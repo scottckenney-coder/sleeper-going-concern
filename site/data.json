@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T08:44:26+00:00",
+  "updated_at_utc": "2026-11-29T17:49:06+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -161,11 +161,11 @@
         "status": "Active"
       },
       {
-        "id": "6801",
-        "name": "Tee Higgins",
+        "id": "11635",
+        "name": "Ladd McConkey",
         "position": "WR",
-        "team": "CIN",
-        "status": "Questionable"
+        "team": "LAC",
+        "status": "Active"
       },
       {
         "id": "13301",
@@ -189,17 +189,17 @@
         "status": "Active"
       },
       {
-        "id": "11635",
-        "name": "Ladd McConkey",
-        "position": "WR",
-        "team": "LAC",
+        "id": "11576",
+        "name": "Braelon Allen",
+        "position": "RB",
+        "team": "NYJ",
         "status": "Active"
       },
       {
-        "id": "12185",
-        "name": "Spencer Shrader",
+        "id": "11786",
+        "name": "Cam Little",
         "position": "K",
-        "team": "IND",
+        "team": "JAX",
         "status": "Active"
       },
       {
@@ -211,13 +211,6 @@
       }
     ],
     "bench": [
-      {
-        "id": "11576",
-        "name": "Braelon Allen",
-        "position": "RB",
-        "team": "NYJ",
-        "status": "Active"
-      },
       {
         "id": "13274",
         "name": "Germie Bernard",
@@ -245,6 +238,13 @@
         "position": "WR",
         "team": "SF",
         "status": "Active"
+      },
+      {
+        "id": "6801",
+        "name": "Tee Higgins",
+        "position": "WR",
+        "team": "CIN",
+        "status": "Out"
       }
     ],
     "reserve": [
@@ -273,10 +273,10 @@
         "status": "Active"
       },
       {
-        "id": "12185",
-        "name": "Spencer Shrader",
+        "id": "11786",
+        "name": "Cam Little",
         "position": "K",
-        "team": "IND",
+        "team": "JAX",
         "status": "Active"
       },
       {
@@ -326,7 +326,7 @@
         "name": "Tee Higgins",
         "position": "WR",
         "team": "CIN",
-        "status": "Questionable"
+        "status": "Out"
       },
       {
         "id": "7611",
@@ -543,13 +543,6 @@
       "status": "Active"
     },
     {
-      "id": "11786",
-      "name": "Cam Little",
-      "position": "K",
-      "team": "JAX",
-      "status": "Active"
-    },
-    {
       "id": "10955",
       "name": "Chad Ryland",
       "position": "K",
@@ -645,7 +638,7 @@
       "name": "Matthew Wright",
       "position": "K",
       "team": "TEN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7922",
@@ -659,6 +652,13 @@
       "name": "Ryan Fitzgerald",
       "position": "K",
       "team": "CAR",
+      "status": "Active"
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "position": "K",
+      "team": "IND",
       "status": "Active"
     },
     {
@@ -792,7 +792,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "1737",
@@ -918,7 +918,7 @@
       "name": "Jack Strand",
       "position": "QB",
       "team": "ATL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3257",
@@ -1128,7 +1128,7 @@
       "name": "Max Brosmer",
       "position": "QB",
       "team": "MIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11559",
@@ -1212,7 +1212,7 @@
       "name": "Shane Buechele",
       "position": "QB",
       "team": "IND",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12524",
@@ -1278,13 +1278,6 @@
       "status": "IR"
     },
     {
-      "id": "6768",
-      "name": "Tua Tagovailoa",
-      "position": "QB",
-      "team": "ATL",
-      "status": "Active"
-    },
-    {
       "id": "13275",
       "name": "Ty Simpson",
       "position": "QB",
@@ -1338,7 +1331,7 @@
       "name": "Zach Wilson",
       "position": "QB",
       "team": "NO",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "6828",
@@ -1352,7 +1345,7 @@
       "name": "Adam Randall",
       "position": "RB",
       "team": "BAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7093",
@@ -1471,7 +1464,7 @@
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11186",
@@ -1485,13 +1478,6 @@
       "name": "Chris Brooks",
       "position": "RB",
       "team": "GB",
-      "status": "Active"
-    },
-    {
-      "id": "11644",
-      "name": "Cody Schrader",
-      "position": "RB",
-      "team": "DEN",
       "status": "Active"
     },
     {
@@ -1744,13 +1730,6 @@
       "name": "Jacob Saylors",
       "position": "RB",
       "team": "DET",
-      "status": "Active"
-    },
-    {
-      "id": "11439",
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "CLE",
       "status": "Active"
     },
     {
@@ -2647,7 +2626,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6001",
@@ -2913,7 +2892,7 @@
       "name": "Jelani Woods",
       "position": "TE",
       "team": "NYJ",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8145",
@@ -3018,7 +2997,7 @@
       "name": "Justin Joly",
       "position": "TE",
       "team": "MIA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7002",
@@ -3277,7 +3256,7 @@
       "name": "Noah Fant",
       "position": "TE",
       "team": "NO",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "7828",
@@ -3452,7 +3431,7 @@
       "name": "Theo Johnson",
       "position": "TE",
       "team": "NYG",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12715",
@@ -3606,7 +3585,7 @@
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12863",
@@ -3903,13 +3882,6 @@
       "status": "IR"
     },
     {
-      "id": "7039",
-      "name": "Cody White",
-      "position": "WR",
-      "team": "LV",
-      "status": "Active"
-    },
-    {
       "id": "13477",
       "name": "Colbie Young",
       "position": "WR",
@@ -4173,7 +4145,7 @@
       "name": "Elijah Sarratt",
       "position": "WR",
       "team": "BAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13313",
@@ -4426,13 +4398,6 @@
       "position": "WR",
       "team": "MIA",
       "status": "Out"
-    },
-    {
-      "id": "11311",
-      "name": "Jason Brownlee",
-      "position": "WR",
-      "team": "TEN",
-      "status": "Active"
     },
     {
       "id": "12484",
@@ -4796,13 +4761,6 @@
       "name": "Malik McClain",
       "position": "WR",
       "team": "NYJ",
-      "status": "Active"
-    },
-    {
-      "id": "5086",
-      "name": "Marquez Valdes-Scantling",
-      "position": "WR",
-      "team": "PIT",
       "status": "Active"
     },
     {
@@ -5435,8 +5393,8 @@
     "11637",
     "11646",
     "1166",
+    "11786",
     "11792",
-    "12185",
     "12474",
     "12481",
     "12489",
@@ -5595,7 +5553,31 @@
     "PIT",
     "SF"
   ],
-  "recent_team_transactions": [],
+  "recent_team_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795970381623,
+      "adds": [
+        {
+          "id": "11786",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "status": "Active"
+        }
+      ],
+      "drops": [
+        {
+          "id": "12185",
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND",
+          "status": "Active"
+        }
+      ]
+    }
+  ],
   "league_teams": [
     {
       "roster_id": 1,
@@ -6478,10 +6460,10 @@
           "status": "Active"
         },
         {
-          "id": "12185",
-          "name": "Spencer Shrader",
+          "id": "11786",
+          "name": "Cam Little",
           "position": "K",
-          "team": "IND",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -6531,7 +6513,7 @@
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "7611",
