@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T00:37:16+00:00",
+  "updated_at_utc": "2026-11-29T08:44:26+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -3823,6 +3823,13 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
+      "status": "Active"
+    },
+    {
+      "id": "13744",
+      "name": "Cameron Ross",
+      "position": "WR",
+      "team": "KC",
       "status": "Active"
     },
     {
