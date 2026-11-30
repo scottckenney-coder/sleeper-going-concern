@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T00:11:21+00:00",
+  "updated_at_utc": "2026-11-30T08:17:43+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -2787,7 +2787,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "5957",
@@ -4740,7 +4740,7 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13285",
@@ -6240,7 +6240,7 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "4199",
@@ -6863,7 +6863,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6806",
