@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T17:49:06+00:00",
+  "updated_at_utc": "2026-11-30T00:11:21+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -172,7 +172,7 @@
         "name": "Antonio Williams",
         "position": "WR",
         "team": "WAS",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "4217",
@@ -298,7 +298,7 @@
         "name": "Antonio Williams",
         "position": "WR",
         "team": "WAS",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "13414",
@@ -715,7 +715,7 @@
       "name": "Athan Kaliakmanis",
       "position": "QB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4892",
@@ -834,7 +834,7 @@
       "name": "Dillon Gabriel",
       "position": "QB",
       "team": "CLE",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11564",
@@ -953,7 +953,7 @@
       "name": "Jalen Milroe",
       "position": "QB",
       "team": "SEA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7262",
@@ -1016,7 +1016,7 @@
       "name": "Joey Aguilar",
       "position": "QB",
       "team": "ARI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "260",
@@ -1261,7 +1261,7 @@
       "name": "Taylen Green",
       "position": "QB",
       "team": "CLE",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11292",
@@ -1611,7 +1611,7 @@
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11199",
@@ -1933,7 +1933,7 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12969",
@@ -2073,7 +2073,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13433",
@@ -2094,7 +2094,7 @@
       "name": "Robert Henry Jr.",
       "position": "RB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13416",
@@ -2297,7 +2297,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11603",
@@ -2584,7 +2584,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "10214",
@@ -2780,7 +2780,7 @@
       "name": "Hunter Long",
       "position": "TE",
       "team": "ARI",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "4995",
@@ -3711,7 +3711,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "13011",
@@ -4033,7 +4033,7 @@
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11834",
@@ -4089,7 +4089,7 @@
       "name": "Dont'e Thornton Jr.",
       "position": "WR",
       "team": "LV",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12946",
@@ -4719,14 +4719,14 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4177",
       "name": "Mack Hollins",
       "position": "WR",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13294",
@@ -4964,7 +4964,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13297",
@@ -5202,7 +5202,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11627",
@@ -5603,7 +5603,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12507",
@@ -5624,7 +5624,7 @@
           "name": "Tyler Shough",
           "position": "QB",
           "team": "NO",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "5844",
@@ -5645,7 +5645,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7588",
@@ -5862,7 +5862,7 @@
           "name": "Cam Skattebo",
           "position": "RB",
           "team": "NYG",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12490",
@@ -6051,7 +6051,7 @@
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "9511",
@@ -6233,7 +6233,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "4017",
@@ -6485,7 +6485,7 @@
           "name": "Antonio Williams",
           "position": "WR",
           "team": "WAS",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13414",
@@ -6597,7 +6597,7 @@
           "name": "Denzel Boston",
           "position": "WR",
           "team": "CLE",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "1373",
@@ -6709,7 +6709,7 @@
           "name": "Malik Washington",
           "position": "WR",
           "team": "MIA",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "12499",
@@ -6835,7 +6835,7 @@
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "11620",
@@ -6912,7 +6912,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "BUF",
