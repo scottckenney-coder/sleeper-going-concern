@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T22:31:36+00:00",
+  "updated_at_utc": "2026-12-01T11:46:58+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -40,7 +40,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -125,18 +125,18 @@
     "username": "kenneysc",
     "roster_id": 8,
     "settings": {
-      "fpts": 1393,
-      "fpts_against": 1223,
-      "fpts_against_decimal": 64,
-      "fpts_decimal": 8,
+      "fpts": 1561,
+      "fpts_against": 1380,
+      "fpts_against_decimal": 28,
+      "fpts_decimal": 2,
       "losses": 5,
-      "ppts": 1557,
-      "ppts_decimal": 88,
+      "ppts": 1728,
+      "ppts_decimal": 62,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
       "waiver_position": 12,
-      "wins": 6
+      "wins": 7
     },
     "starters": [
       {
@@ -372,7 +372,7 @@
       }
     ]
   },
-  "week": 12,
+  "week": 13,
   "free_agents": [
     {
       "id": "ARI",
@@ -876,7 +876,7 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13269",
@@ -918,7 +918,7 @@
       "name": "Haynes King",
       "position": "QB",
       "team": "CAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "9998",
@@ -1754,6 +1754,13 @@
       "status": "Active"
     },
     {
+      "id": "11439",
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "status": "Active"
+    },
+    {
       "id": "3868",
       "name": "Jalen Richard",
       "position": "RB",
@@ -1926,7 +1933,7 @@
       "name": "Kenny Gainwell",
       "position": "RB",
       "team": "TB",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13436",
@@ -2731,7 +2738,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "5985",
@@ -4236,7 +4243,7 @@
       "name": "Harrison Wallace III",
       "position": "WR",
       "team": "ARI",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8861",
@@ -4257,6 +4264,13 @@
       "name": "Isaiah Bond",
       "position": "WR",
       "team": "CLE",
+      "status": "Active"
+    },
+    {
+      "id": "6920",
+      "name": "Isaiah Hodgins",
+      "position": "WR",
+      "team": "PIT",
       "status": "Active"
     },
     {
@@ -5167,7 +5181,7 @@
       "name": "Tez Johnson",
       "position": "WR",
       "team": "TB",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12860",
@@ -5588,31 +5602,7 @@
     "PIT",
     "SF"
   ],
-  "recent_team_transactions": [
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795970381623,
-      "adds": [
-        {
-          "id": "11786",
-          "name": "Cam Little",
-          "position": "K",
-          "team": "JAX",
-          "status": "Active"
-        }
-      ],
-      "drops": [
-        {
-          "id": "12185",
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
-          "status": "Active"
-        }
-      ]
-    }
-  ],
+  "recent_team_transactions": [],
   "league_teams": [
     {
       "roster_id": 1,
@@ -5620,9 +5610,9 @@
       "name": "Who Dey Consulting",
       "record": {
         "wins": 10,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "points_for": 1629.78
+        "points_for": 1786.42
       },
       "waiver_position": 8,
       "players": [
@@ -5746,9 +5736,9 @@
       "name": "Jess249",
       "record": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "points_for": 1281.76
+        "points_for": 1379.32
       },
       "waiver_position": 1,
       "players": [
@@ -5865,9 +5855,9 @@
       "name": "WillyPickles",
       "record": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "points_for": 1188.42
+        "points_for": 1251.22
       },
       "waiver_position": 4,
       "players": [
@@ -5983,10 +5973,10 @@
       "owner_id": "1397805758120230912",
       "name": "Twin1",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0,
-        "points_for": 1303.88
+        "points_for": 1450.4
       },
       "waiver_position": 5,
       "players": [
@@ -6110,9 +6100,9 @@
       "name": "Veronica\u2019s Victory",
       "record": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "points_for": 1457.98
+        "points_for": 1594.0
       },
       "waiver_position": 2,
       "players": [
@@ -6205,7 +6195,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "8228",
@@ -6229,9 +6219,9 @@
       "name": "Unreconcilable Defenses ",
       "record": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "points_for": 1316.96
+        "points_for": 1418.46
       },
       "waiver_position": 10,
       "players": [
@@ -6355,9 +6345,9 @@
       "name": "Account Me In",
       "record": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "points_for": 1183.66
+        "points_for": 1280.99
       },
       "waiver_position": 3,
       "players": [
@@ -6473,10 +6463,10 @@
       "owner_id": "1399050648841883648",
       "name": "Going Concern",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "points_for": 1393.08
+        "points_for": 1561.02
       },
       "waiver_position": 12,
       "players": [
@@ -6599,10 +6589,10 @@
       "owner_id": "1395412496453488640",
       "name": "Fi-Skol Year",
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "points_for": 1338.54
+        "points_for": 1481.06
       },
       "waiver_position": 9,
       "players": [
@@ -6718,10 +6708,10 @@
       "owner_id": "1266075211967496192",
       "name": "Go Pack Go Kraft \ud83e\uddc0 ",
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0,
-        "points_for": 1530.36
+        "points_for": 1641.5
       },
       "waiver_position": 11,
       "players": [
@@ -6844,10 +6834,10 @@
       "owner_id": "1400686465540730880",
       "name": "sunnyDD",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "points_for": 1303.4
+        "points_for": 1495.0
       },
       "waiver_position": 7,
       "players": [
@@ -6963,10 +6953,10 @@
       "owner_id": "1400840011712036864",
       "name": "Caboose",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "points_for": 1279.22
+        "points_for": 1428.66
       },
       "waiver_position": 6,
       "players": [
