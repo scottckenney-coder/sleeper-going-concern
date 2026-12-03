@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02T10:49:52+00:00",
+  "updated_at_utc": "2026-12-03T13:21:50+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -168,6 +168,13 @@
         "status": "Active"
       },
       {
+        "id": "12718",
+        "name": "Konata Mumpfield",
+        "position": "WR",
+        "team": "LAR",
+        "status": "Active"
+      },
+      {
         "id": "4217",
         "name": "George Kittle",
         "position": "TE",
@@ -182,10 +189,10 @@
         "status": "Active"
       },
       {
-        "id": "11576",
-        "name": "Braelon Allen",
-        "position": "RB",
-        "team": "NYJ",
+        "id": "13294",
+        "name": "Makai Lemon",
+        "position": "WR",
+        "team": "PHI",
         "status": "Active"
       },
       {
@@ -205,10 +212,10 @@
     ],
     "bench": [
       {
-        "id": "12718",
-        "name": "Konata Mumpfield",
-        "position": "WR",
-        "team": "LAR",
+        "id": "11576",
+        "name": "Braelon Allen",
+        "position": "RB",
+        "team": "NYJ",
         "status": "Active"
       },
       {
@@ -216,13 +223,6 @@
         "name": "Germie Bernard",
         "position": "WR",
         "team": "PIT",
-        "status": "Active"
-      },
-      {
-        "id": "13294",
-        "name": "Makai Lemon",
-        "position": "WR",
-        "team": "PHI",
         "status": "Active"
       },
       {
@@ -613,13 +613,6 @@
       "status": "Active"
     },
     {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "position": "K",
-      "team": "KC",
-      "status": "Active"
-    },
-    {
       "id": "13804",
       "name": "Kansei Matsuzawa",
       "position": "K",
@@ -771,13 +764,20 @@
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "status": "Questionable"
+      "status": "Doubtful"
     },
     {
       "id": "3161",
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
+      "status": "Active"
+    },
+    {
+      "id": "11851",
+      "name": "Carter Bradley",
+      "position": "QB",
+      "team": "JAX",
       "status": "Active"
     },
     {
@@ -828,6 +828,13 @@
       "position": "QB",
       "team": "HOU",
       "status": "Active"
+    },
+    {
+      "id": "4017",
+      "name": "Deshaun Watson",
+      "position": "QB",
+      "team": "CLE",
+      "status": "IR"
     },
     {
       "id": "12486",
@@ -974,7 +981,7 @@
       "name": "Jameis Winston",
       "position": "QB",
       "team": "NYG",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "6136",
@@ -1093,7 +1100,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8161",
@@ -1148,7 +1155,7 @@
       "id": "4464",
       "name": "Nick Mullens",
       "position": "QB",
-      "team": "JAX",
+      "team": "SEA",
       "status": "Active"
     },
     {
@@ -1170,13 +1177,6 @@
       "name": "Riley Leonard",
       "position": "QB",
       "team": "IND",
-      "status": "Active"
-    },
-    {
-      "id": "4943",
-      "name": "Sam Darnold",
-      "position": "QB",
-      "team": "SEA",
       "status": "Active"
     },
     {
@@ -1334,6 +1334,13 @@
       "status": "Active"
     },
     {
+      "id": "6828",
+      "name": "AJ Dillon",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "13302",
       "name": "Adam Randall",
       "position": "RB",
@@ -1401,7 +1408,7 @@
       "name": "Austin Ekeler",
       "position": "RB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11273",
@@ -1495,6 +1502,13 @@
       "status": "Active"
     },
     {
+      "id": "6659",
+      "name": "Craig Reynolds",
+      "position": "RB",
+      "team": "TB",
+      "status": "Active"
+    },
+    {
       "id": "12471",
       "name": "DJ Giddens",
       "position": "RB",
@@ -1520,6 +1534,13 @@
       "name": "Damon Bankston",
       "position": "RB",
       "team": "MIN",
+      "status": "Active"
+    },
+    {
+      "id": "4718",
+      "name": "Dare Ogunbowale",
+      "position": "RB",
+      "team": "HOU",
       "status": "Active"
     },
     {
@@ -1604,13 +1625,6 @@
       "name": "Elijah McGuire",
       "position": "RB",
       "team": "KC",
-      "status": "Active"
-    },
-    {
-      "id": "7561",
-      "name": "Elijah Mitchell",
-      "position": "RB",
-      "team": "PHI",
       "status": "Active"
     },
     {
@@ -1803,13 +1817,6 @@
       "status": "Active"
     },
     {
-      "id": "12457",
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": "PHI",
-      "status": "Active"
-    },
-    {
       "id": "11643",
       "name": "Jaylen Wright",
       "position": "RB",
@@ -1822,6 +1829,13 @@
       "position": "RB",
       "team": "WAS",
       "status": "IR"
+    },
+    {
+      "id": "7599",
+      "name": "Jermar Jefferson",
+      "position": "RB",
+      "team": "ARI",
+      "status": "Active"
     },
     {
       "id": "8143",
@@ -1933,7 +1947,7 @@
       "name": "Kenny Gainwell",
       "position": "RB",
       "team": "TB",
-      "status": "Questionable"
+      "status": "IR"
     },
     {
       "id": "13436",
@@ -2101,7 +2115,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13433",
@@ -2143,7 +2157,7 @@
       "name": "Roschon Johnson",
       "position": "RB",
       "team": "CHI",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6918",
@@ -2297,7 +2311,7 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8139",
@@ -2545,17 +2559,17 @@
       "status": "Active"
     },
     {
+      "id": "5022",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "team": "PHI",
+      "status": "Doubtful"
+    },
+    {
       "id": "13577",
       "name": "Dallen Bentley",
       "position": "TE",
       "team": "DEN",
-      "status": "Active"
-    },
-    {
-      "id": "5001",
-      "name": "Dalton Schultz",
-      "position": "TE",
-      "team": "HOU",
       "status": "Active"
     },
     {
@@ -2591,7 +2605,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12357",
@@ -2605,7 +2619,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "10214",
@@ -2766,7 +2780,7 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12502",
@@ -3056,13 +3070,6 @@
       "status": "Active"
     },
     {
-      "id": "7597",
-      "name": "Kenny Yeboah",
-      "position": "TE",
-      "team": "ARI",
-      "status": "Questionable"
-    },
-    {
       "id": "13330",
       "name": "Kenyon Sadiq",
       "position": "TE",
@@ -3277,7 +3284,7 @@
       "name": "Noah Fant",
       "position": "TE",
       "team": "NO",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7828",
@@ -3347,7 +3354,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "4602",
@@ -3543,7 +3550,7 @@
       "name": "Tyler Higbee",
       "position": "TE",
       "team": "LAR",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13434",
@@ -3641,7 +3648,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "12460",
@@ -3879,7 +3886,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13311",
@@ -4015,6 +4022,13 @@
       "status": "Active"
     },
     {
+      "id": "11964",
+      "name": "Dayton Wade",
+      "position": "WR",
+      "team": "MIN",
+      "status": "Active"
+    },
+    {
       "id": "13417",
       "name": "De'Zhaun Stribling",
       "position": "WR",
@@ -4089,13 +4103,6 @@
       "name": "Deven Thompkins",
       "position": "WR",
       "team": "LV",
-      "status": "Active"
-    },
-    {
-      "id": "6847",
-      "name": "Devin Duvernay",
-      "position": "WR",
-      "team": "ARI",
       "status": "Active"
     },
     {
@@ -4411,7 +4418,7 @@
       "name": "Jalen Royals",
       "position": "WR",
       "team": "KC",
-      "status": "Questionable"
+      "status": "IR"
     },
     {
       "id": "8117",
@@ -4495,7 +4502,7 @@
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11911",
@@ -4587,6 +4594,13 @@
       "position": "WR",
       "team": "BUF",
       "status": "IR"
+    },
+    {
+      "id": "9489",
+      "name": "Justin Shorter",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Active"
     },
     {
       "id": "5374",
@@ -4806,11 +4820,18 @@
       "status": "Active"
     },
     {
+      "id": "5086",
+      "name": "Marquez Valdes-Scantling",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Active"
+    },
+    {
       "id": "11628",
       "name": "Marvin Harrison Jr.",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "9494",
@@ -4887,7 +4908,7 @@
       "name": "Myles Price",
       "position": "WR",
       "team": "MIN",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13963",
@@ -4915,7 +4936,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13318",
@@ -5100,13 +5121,6 @@
       "status": "Active"
     },
     {
-      "id": "11257",
-      "name": "Shedrick Jackson",
-      "position": "WR",
-      "team": "ARI",
-      "status": "Active"
-    },
-    {
       "id": "7812",
       "name": "Simi Fehoko",
       "position": "WR",
@@ -5237,7 +5251,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13356",
@@ -5377,7 +5391,7 @@
       "name": "Xavier Legette",
       "position": "WR",
       "team": "CAR",
-      "status": "Active"
+      "status": "IR"
     },
     {
       "id": "12520",
@@ -5405,7 +5419,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13411",
@@ -5473,6 +5487,7 @@
     "12530",
     "12533",
     "12534",
+    "1264",
     "12711",
     "12718",
     "13274",
@@ -5502,7 +5517,6 @@
     "3294",
     "3321",
     "3451",
-    "4017",
     "4034",
     "4035",
     "4037",
@@ -5513,11 +5527,12 @@
     "4217",
     "4866",
     "4881",
+    "4943",
     "4983",
     "4984",
     "4993",
+    "5001",
     "5012",
-    "5022",
     "5045",
     "5844",
     "5846",
@@ -5588,7 +5603,6 @@
     "9488",
     "9500",
     "9509",
-    "96",
     "9753",
     "9756",
     "9758",
@@ -5635,7 +5649,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12507",
@@ -5768,7 +5782,7 @@
           "name": "Malik Nabers",
           "position": "WR",
           "team": "NYG",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12493",
@@ -5915,7 +5929,7 @@
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "2133",
@@ -6041,7 +6055,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6813",
@@ -6125,7 +6139,7 @@
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12518",
@@ -6202,7 +6216,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "8228",
@@ -6261,18 +6275,18 @@
           "status": "Active"
         },
         {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "position": "K",
+          "team": "KC",
+          "status": "Active"
+        },
+        {
           "id": "2216",
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "status": "Active"
-        },
-        {
-          "id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "team": "CLE",
-          "status": "IR"
+          "status": "Questionable"
         },
         {
           "id": "4199",
@@ -6296,11 +6310,18 @@
           "status": "IR"
         },
         {
-          "id": "5022",
-          "name": "Dallas Goedert",
+          "id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "status": "Active"
+        },
+        {
+          "id": "5001",
+          "name": "Dalton Schultz",
           "position": "TE",
-          "team": "PHI",
-          "status": "Questionable"
+          "team": "HOU",
+          "status": "Active"
         },
         {
           "id": "6083",
@@ -6328,13 +6349,6 @@
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT",
-          "status": "Active"
-        },
-        {
-          "id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "team": "",
           "status": "Active"
         },
         {
@@ -6377,7 +6391,7 @@
           "name": "Jonathon Brooks",
           "position": "RB",
           "team": "CAR",
-          "status": "IR"
+          "status": "Active"
         },
         {
           "id": "12530",
@@ -6769,7 +6783,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6804",
@@ -6860,7 +6874,7 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "11604",
@@ -7000,14 +7014,14 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "team": "CLE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13279",
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "3321",
