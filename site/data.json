@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-03T13:21:50+00:00",
+  "updated_at_utc": "2026-12-04T08:35:24+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -151,7 +151,7 @@
         "name": "James Cook III",
         "position": "RB",
         "team": "BUF",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "9224",
@@ -347,7 +347,7 @@
         "name": "James Cook III",
         "position": "RB",
         "team": "BUF",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "9224",
@@ -575,7 +575,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4195",
@@ -897,7 +897,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12705",
@@ -1275,7 +1275,7 @@
       "name": "Ty Simpson",
       "position": "QB",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7083",
@@ -1335,7 +1335,7 @@
     },
     {
       "id": "6828",
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "position": "RB",
       "team": "PHI",
       "status": "Active"
@@ -1733,13 +1733,6 @@
       "status": "Active"
     },
     {
-      "id": "6806",
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "team": "DEN",
-      "status": "Active"
-    },
-    {
       "id": "12356",
       "name": "Jabari Small",
       "position": "RB",
@@ -1817,6 +1810,13 @@
       "status": "Active"
     },
     {
+      "id": "12457",
+      "name": "Jaydon Blue",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "11643",
       "name": "Jaylen Wright",
       "position": "RB",
@@ -1870,13 +1870,6 @@
       "name": "Josh Williams",
       "position": "RB",
       "team": "TB",
-      "status": "Active"
-    },
-    {
-      "id": "13923",
-      "name": "Joshua Pitsenberger",
-      "position": "RB",
-      "team": "HOU",
       "status": "Active"
     },
     {
@@ -2983,7 +2976,7 @@
       "name": "Jonnu Smith",
       "position": "TE",
       "team": "GB",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13273",
@@ -3508,7 +3501,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11381",
@@ -3949,7 +3942,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13413",
@@ -4628,7 +4621,7 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8755",
@@ -5419,7 +5412,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13411",
@@ -5649,7 +5642,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12507",
@@ -5698,7 +5691,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7588",
@@ -5950,7 +5943,7 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7564",
@@ -6181,7 +6174,7 @@
           "name": "Matthew Stafford",
           "position": "QB",
           "team": "LAR",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6650",
@@ -6349,7 +6342,7 @@
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "DEN",
@@ -6580,7 +6573,7 @@
           "name": "James Cook III",
           "position": "RB",
           "team": "BUF",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "9224",
@@ -6664,7 +6657,7 @@
           "name": "DK Metcalf",
           "position": "WR",
           "team": "PIT",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6794",
@@ -6895,7 +6888,7 @@
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "1466",
