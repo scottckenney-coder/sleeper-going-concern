@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T08:35:24+00:00",
+  "updated_at_utc": "2026-12-04T17:56:48+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -662,13 +662,6 @@
       "status": "Active"
     },
     {
-      "id": "11065",
-      "name": "Adrian Martinez",
-      "position": "QB",
-      "team": "SEA",
-      "status": "Active"
-    },
-    {
       "id": "10866",
       "name": "Aidan O'Connell",
       "position": "QB",
@@ -764,7 +757,7 @@
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "3161",
@@ -2325,7 +2318,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "11603",
@@ -2598,7 +2591,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12357",
@@ -3501,7 +3494,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "11381",
@@ -3879,7 +3872,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13311",
@@ -4453,7 +4446,7 @@
       "name": "Jared Wayne",
       "position": "WR",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "12484",
