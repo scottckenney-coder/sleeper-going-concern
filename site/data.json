@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T09:01:33+00:00",
+  "updated_at_utc": "2026-12-05T17:57:09+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1586,13 +1586,6 @@
       "status": "Active"
     },
     {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "position": "RB",
-      "team": "NYG",
-      "status": "Active"
-    },
-    {
       "id": "11574",
       "name": "Dylan Laube",
       "position": "RB",
@@ -2396,6 +2389,13 @@
       "position": "TE",
       "team": "JAX",
       "status": "Active"
+    },
+    {
+      "id": "9480",
+      "name": "Brenton Strange",
+      "position": "TE",
+      "team": "JAX",
+      "status": "Out"
     },
     {
       "id": "7568",
@@ -5530,6 +5530,7 @@
     "5947",
     "5967",
     "6083",
+    "6130",
     "6650",
     "6770",
     "6786",
@@ -5582,7 +5583,6 @@
     "9221",
     "9224",
     "9228",
-    "9480",
     "9482",
     "9484",
     "9487",
@@ -6044,6 +6044,13 @@
           "status": "Active"
         },
         {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active"
+        },
+        {
           "id": "6813",
           "name": "Jonathan Taylor",
           "position": "RB",
@@ -6084,13 +6091,6 @@
           "position": "QB",
           "team": "CAR",
           "status": "Active"
-        },
-        {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX",
-          "status": "Out"
         },
         {
           "id": "JAX",
