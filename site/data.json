@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T00:01:38+00:00",
+  "updated_at_utc": "2026-12-06T07:28:42+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -6671,7 +6671,7 @@
           "name": "Brock Purdy",
           "position": "QB",
           "team": "SF",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "8210",
