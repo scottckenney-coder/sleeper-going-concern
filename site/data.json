@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T17:57:09+00:00",
+  "updated_at_utc": "2026-12-06T00:01:38+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -253,7 +253,7 @@
         "name": "Romeo Doubs",
         "position": "WR",
         "team": "NE",
-        "status": "IR"
+        "status": "Questionable"
       }
     ],
     "taxi": [],
@@ -340,7 +340,7 @@
         "name": "Romeo Doubs",
         "position": "WR",
         "team": "NE",
-        "status": "IR"
+        "status": "Questionable"
       },
       {
         "id": "8138",
@@ -1397,13 +1397,6 @@
       "status": "Active"
     },
     {
-      "id": "4663",
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WAS",
-      "status": "Active"
-    },
-    {
       "id": "11273",
       "name": "Ben VanSumeren",
       "position": "RB",
@@ -1738,6 +1731,13 @@
       "position": "RB",
       "team": "DET",
       "status": "Active"
+    },
+    {
+      "id": "13286",
+      "name": "Jadarian Price",
+      "position": "RB",
+      "team": "SEA",
+      "status": "Out"
     },
     {
       "id": "11439",
@@ -2878,7 +2878,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "8698",
@@ -3739,7 +3739,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13011",
@@ -3830,7 +3830,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13744",
@@ -3872,7 +3872,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13311",
@@ -3935,7 +3935,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13413",
@@ -4145,7 +4145,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "IR"
+      "status": "Active"
     },
     {
       "id": "11474",
@@ -4383,7 +4383,7 @@
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "8180",
@@ -4530,7 +4530,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13325",
@@ -5480,7 +5480,6 @@
     "13274",
     "13279",
     "13281",
-    "13286",
     "13287",
     "13294",
     "13298",
@@ -5511,6 +5510,7 @@
     "4199",
     "421",
     "4217",
+    "4663",
     "4866",
     "4881",
     "4943",
@@ -5628,7 +5628,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "IR"
+          "status": "Questionable"
         },
         {
           "id": "12495",
@@ -6559,7 +6559,7 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "status": "IR"
+          "status": "Questionable"
         },
         {
           "id": "8138",
@@ -6877,17 +6877,17 @@
           "status": "Active"
         },
         {
-          "id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Questionable"
-        },
-        {
           "id": "1466",
           "name": "Travis Kelce",
           "position": "TE",
           "team": "KC",
+          "status": "Active"
+        },
+        {
+          "id": "4663",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS",
           "status": "Active"
         },
         {
@@ -7000,7 +7000,7 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "team": "CLE",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "13279",
