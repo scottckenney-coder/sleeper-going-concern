@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T23:20:27+00:00",
+  "updated_at_utc": "2026-12-07T08:04:41+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -833,7 +833,7 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5854",
@@ -1582,7 +1582,7 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4263",
@@ -3923,13 +3923,6 @@
       "status": "Active"
     },
     {
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "status": "Active"
-    },
-    {
       "id": "13413",
       "name": "Cyrus Allen",
       "position": "WR",
@@ -4532,6 +4525,13 @@
       "status": "Out"
     },
     {
+      "id": "9756",
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "status": "Active"
+    },
+    {
       "id": "13325",
       "name": "Jordan Hudson",
       "position": "WR",
@@ -4627,7 +4627,7 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3634",
@@ -4823,7 +4823,7 @@
       "name": "Marvin Harrison Jr.",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "9494",
@@ -5502,6 +5502,7 @@
     "4034",
     "4035",
     "4037",
+    "4039",
     "4046",
     "4147",
     "4199",
@@ -5587,7 +5588,6 @@
     "9500",
     "9509",
     "9753",
-    "9756",
     "9758",
     "9997",
     "BAL",
@@ -5942,7 +5942,7 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7564",
@@ -6334,14 +6334,14 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "DEN",
@@ -7016,6 +7016,13 @@
           "status": "Questionable"
         },
         {
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Active"
+        },
+        {
           "id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
@@ -7055,13 +7062,6 @@
           "name": "Josh Downs",
           "position": "WR",
           "team": "KC",
-          "status": "Active"
-        },
-        {
-          "id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
           "status": "Active"
         },
         {
