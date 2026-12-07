@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T08:04:41+00:00",
+  "updated_at_utc": "2026-12-07T21:51:21+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -673,6 +673,13 @@
       "position": "QB",
       "team": "WAS",
       "status": "Out"
+    },
+    {
+      "id": "11931",
+      "name": "Austin Reed",
+      "position": "QB",
+      "team": "BAL",
+      "status": "Active"
     },
     {
       "id": "4892",
@@ -1692,6 +1699,13 @@
     {
       "id": "13348",
       "name": "J'Mari Taylor",
+      "position": "RB",
+      "team": "JAX",
+      "status": "Active"
+    },
+    {
+      "id": "6806",
+      "name": "J.K. Dobbins",
       "position": "RB",
       "team": "JAX",
       "status": "Active"
@@ -3360,7 +3374,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "12217",
@@ -4074,6 +4088,13 @@
       "name": "Deven Thompkins",
       "position": "WR",
       "team": "LV",
+      "status": "Active"
+    },
+    {
+      "id": "6847",
+      "name": "Devin Duvernay",
+      "position": "WR",
+      "team": "BAL",
       "status": "Active"
     },
     {
@@ -6208,7 +6229,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "8228",
