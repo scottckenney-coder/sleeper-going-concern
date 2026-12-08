@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T07:41:02+00:00",
+  "updated_at_utc": "2026-12-08T20:23:54+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -23,7 +23,7 @@
     ],
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -714,6 +714,13 @@
       "name": "Brady Cook",
       "position": "QB",
       "team": "MIA",
+      "status": "Active"
+    },
+    {
+      "id": "3357",
+      "name": "Brandon Allen",
+      "position": "QB",
+      "team": "NE",
       "status": "Active"
     },
     {
@@ -1795,13 +1802,6 @@
       "status": "Active"
     },
     {
-      "id": "12457",
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": "PHI",
-      "status": "Active"
-    },
-    {
       "id": "11643",
       "name": "Jaylen Wright",
       "position": "RB",
@@ -1814,13 +1814,6 @@
       "position": "RB",
       "team": "WAS",
       "status": "IR"
-    },
-    {
-      "id": "7599",
-      "name": "Jermar Jefferson",
-      "position": "RB",
-      "team": "ARI",
-      "status": "Active"
     },
     {
       "id": "8143",
