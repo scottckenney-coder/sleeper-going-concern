@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T21:51:21+00:00",
+  "updated_at_utc": "2026-12-08T07:41:02+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -40,7 +40,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -125,13 +125,13 @@
     "username": "kenneysc",
     "roster_id": 8,
     "settings": {
-      "fpts": 1561,
-      "fpts_against": 1380,
-      "fpts_against_decimal": 28,
-      "fpts_decimal": 2,
-      "losses": 5,
-      "ppts": 1728,
-      "ppts_decimal": 62,
+      "fpts": 1666,
+      "fpts_against": 1490,
+      "fpts_against_decimal": 34,
+      "fpts_decimal": 44,
+      "losses": 6,
+      "ppts": 1851,
+      "ppts_decimal": 84,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
@@ -357,7 +357,7 @@
       }
     ]
   },
-  "week": 13,
+  "week": 14,
   "free_agents": [
     {
       "id": "ARI",
@@ -1141,7 +1141,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4926",
@@ -2100,7 +2100,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13433",
@@ -4039,7 +4039,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "14020",
@@ -4550,7 +4550,7 @@
       "name": "Jordan Addison",
       "position": "WR",
       "team": "MIN",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13325",
@@ -5627,23 +5627,7 @@
     "SF",
     "TB"
   ],
-  "recent_team_transactions": [
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796571435800,
-      "adds": [],
-      "drops": [
-        {
-          "id": "13274",
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active"
-        }
-      ]
-    }
-  ],
+  "recent_team_transactions": [],
   "league_teams": [
     {
       "roster_id": 1,
@@ -5651,9 +5635,9 @@
       "name": "Who Dey Consulting",
       "record": {
         "wins": 10,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "points_for": 1786.42
+        "points_for": 1884.56
       },
       "waiver_position": 11,
       "players": [
@@ -5770,9 +5754,9 @@
       "name": "Jess249",
       "record": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "points_for": 1379.32
+        "points_for": 1468.02
       },
       "waiver_position": 1,
       "players": [
@@ -5889,9 +5873,9 @@
       "name": "WillyPickles",
       "record": {
         "wins": 2,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "points_for": 1251.22
+        "points_for": 1312.72
       },
       "waiver_position": 3,
       "players": [
@@ -6007,10 +5991,10 @@
       "owner_id": "1397805758120230912",
       "name": "Twin1",
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "points_for": 1450.4
+        "points_for": 1560.46
       },
       "waiver_position": 8,
       "players": [
@@ -6134,9 +6118,9 @@
       "name": "Veronica\u2019s Victory",
       "record": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "points_for": 1594.0
+        "points_for": 1692.92
       },
       "waiver_position": 10,
       "players": [
@@ -6252,10 +6236,10 @@
       "owner_id": "1398437722191884288",
       "name": "Unreconcilable Defenses ",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "points_for": 1418.46
+        "points_for": 1545.04
       },
       "waiver_position": 6,
       "players": [
@@ -6379,9 +6363,9 @@
       "name": "Account Me In",
       "record": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "points_for": 1280.99
+        "points_for": 1341.68
       },
       "waiver_position": 2,
       "players": [
@@ -6498,9 +6482,9 @@
       "name": "Going Concern",
       "record": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "points_for": 1561.02
+        "points_for": 1666.44
       },
       "waiver_position": 12,
       "players": [
@@ -6616,10 +6600,10 @@
       "owner_id": "1395412496453488640",
       "name": "Fi-Skol Year",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "points_for": 1481.06
+        "points_for": 1655.28
       },
       "waiver_position": 5,
       "players": [
@@ -6735,10 +6719,10 @@
       "owner_id": "1266075211967496192",
       "name": "Go Pack Go Kraft \ud83e\uddc0 ",
       "record": {
-        "wins": 10,
+        "wins": 11,
         "losses": 2,
         "ties": 0,
-        "points_for": 1641.5
+        "points_for": 1747.66
       },
       "waiver_position": 7,
       "players": [
@@ -6861,10 +6845,10 @@
       "owner_id": "1400686465540730880",
       "name": "sunnyDD",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "points_for": 1495.0
+        "points_for": 1653.56
       },
       "waiver_position": 9,
       "players": [
@@ -6980,10 +6964,10 @@
       "owner_id": "1400840011712036864",
       "name": "Caboose",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "points_for": 1428.66
+        "points_for": 1550.04
       },
       "waiver_position": 4,
       "players": [
