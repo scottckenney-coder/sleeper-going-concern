@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T20:23:54+00:00",
+  "updated_at_utc": "2026-12-09T05:42:30+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1459,6 +1459,13 @@
       "status": "Active"
     },
     {
+      "id": "11582",
+      "name": "Carson Steele",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "11370",
       "name": "Chris Brooks",
       "position": "RB",
@@ -2278,6 +2285,13 @@
       "status": "IR"
     },
     {
+      "id": "12826",
+      "name": "Ulysses Bentley IV",
+      "position": "RB",
+      "team": "CLE",
+      "status": "Active"
+    },
+    {
       "id": "3309",
       "name": "Wendell Smallwood",
       "position": "RB",
@@ -2726,6 +2740,13 @@
       "status": "Active"
     },
     {
+      "id": "13630",
+      "name": "Evan Svoboda",
+      "position": "TE",
+      "team": "NO",
+      "status": "Active"
+    },
+    {
       "id": "7531",
       "name": "Feleipe Franks",
       "position": "TE",
@@ -2891,6 +2912,13 @@
       "name": "James Mitchell",
       "position": "TE",
       "team": "DAL",
+      "status": "Active"
+    },
+    {
+      "id": "13879",
+      "name": "Jameson Geers",
+      "position": "TE",
+      "team": "MIA",
       "status": "Active"
     },
     {
@@ -3367,7 +3395,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "12217",
@@ -3402,7 +3430,7 @@
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5409",
@@ -4245,6 +4273,13 @@
       "status": "Active"
     },
     {
+      "id": "7559",
+      "name": "Ihmir Smith-Marsette",
+      "position": "WR",
+      "team": "BAL",
+      "status": "Active"
+    },
+    {
       "id": "8861",
       "name": "Irvin Charles",
       "position": "WR",
@@ -4742,6 +4777,13 @@
       "status": "Active"
     },
     {
+      "id": "13208",
+      "name": "Kyrese Rowan",
+      "position": "WR",
+      "team": "NO",
+      "status": "Active"
+    },
+    {
       "id": "12699",
       "name": "LaJohntay Wester",
       "position": "WR",
@@ -4809,6 +4851,13 @@
       "name": "Malachi Fields",
       "position": "WR",
       "team": "NYG",
+      "status": "Active"
+    },
+    {
+      "id": "14058",
+      "name": "Malick Meiga",
+      "position": "WR",
+      "team": "MIA",
       "status": "Active"
     },
     {
@@ -5695,7 +5744,7 @@
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7839",
@@ -6325,7 +6374,7 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "team": "DAL",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7021",
