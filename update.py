@@ -20,6 +20,8 @@ def get(path):
     raise RuntimeError(f'Could not retrieve {url}: {last}')
 
 league = get(f'/league/{LEAGUE_ID}')
+if str(league.get('league_id')) != LEAGUE_ID:
+    raise RuntimeError('Sleeper league ID mismatch')
 users = get(f'/league/{LEAGUE_ID}/users')
 rosters = get(f'/league/{LEAGUE_ID}/rosters')
 state = get('/state/nfl')
@@ -57,12 +59,22 @@ for pid, p in players.items():
     free_agents.append(info(pid))
 free_agents.sort(key=lambda p:(p['position'],p['name']))
 week = state.get('week') or state.get('display_week') or 1
-transactions = get(f'/league/{LEAGUE_ID}/transactions/{week}')
+transactions = []
+seen_transactions = set()
+for transaction_week in range(max(1, int(week) - 1), int(week) + 2):
+    for tx in get(f'/league/{LEAGUE_ID}/transactions/{transaction_week}'):
+        tx_id = tx.get('transaction_id')
+        if tx_id and tx_id in seen_transactions:
+            continue
+        if tx_id:
+            seen_transactions.add(tx_id)
+        transactions.append(tx)
+transactions.sort(key=lambda tx: tx.get('created') or 0, reverse=True)
 my_tx = []
 for tx in transactions:
     if roster['roster_id'] not in (tx.get('roster_ids') or []):
         continue
-    my_tx.append({'type':tx.get('type'), 'status':tx.get('status'), 'created':tx.get('created'),
+    my_tx.append({'transaction_id':tx.get('transaction_id'), 'type':tx.get('type'), 'status':tx.get('status'), 'created':tx.get('created'), 'status_updated':tx.get('status_updated'), 'leg':tx.get('leg'),
                   'adds':[info(pid) for pid,rid in (tx.get('adds') or {}).items() if rid == roster['roster_id']],
                   'drops':[info(pid) for pid,rid in (tx.get('drops') or {}).items() if rid == roster['roster_id']]})
 
