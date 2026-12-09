@@ -5,10 +5,11 @@ on:
     branches: [main]
     paths:
       - update.py
+      - .github/workflows/update.yml
   schedule:
-    # Hourly at :17 UTC during NFL season (September through January).
+    # Every 15 minutes during NFL season (September through January).
     # GitHub scheduled runs are best-effort and may be delayed.
-    - cron: '17 * * 9-12,1 *'
+    - cron: '7,22,37,52 * * 9-12,1 *'
 permissions:
   contents: write
   pages: write
