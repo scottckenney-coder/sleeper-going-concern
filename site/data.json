@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T05:00:18+00:00",
+  "updated_at_utc": "2026-12-10T20:47:25+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -374,6 +374,13 @@
       "status": ""
     },
     {
+      "id": "BUF",
+      "name": "BUF",
+      "position": "DEF",
+      "team": "BUF",
+      "status": ""
+    },
+    {
       "id": "CAR",
       "name": "CAR",
       "position": "DEF",
@@ -511,13 +518,6 @@
       "name": "Brandon McManus",
       "position": "K",
       "team": "LAR",
-      "status": "Active"
-    },
-    {
-      "id": "2020",
-      "name": "Cairo Santos",
-      "position": "K",
-      "team": "CHI",
       "status": "Active"
     },
     {
@@ -1592,13 +1592,6 @@
       "status": "Active"
     },
     {
-      "id": "12469",
-      "name": "Dylan Sampson",
-      "position": "RB",
-      "team": "CLE",
-      "status": "Active"
-    },
-    {
       "id": "13423",
       "name": "Eli Heidenreich",
       "position": "RB",
@@ -2173,13 +2166,6 @@
       "status": "Active"
     },
     {
-      "id": "11729",
-      "name": "Sione Vaki",
-      "position": "RB",
-      "team": "DET",
-      "status": "Active"
-    },
-    {
       "id": "12543",
       "name": "Tahj Brooks",
       "position": "RB",
@@ -2744,7 +2730,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "5985",
@@ -3514,7 +3500,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11381",
@@ -4861,6 +4847,13 @@
       "status": "Active"
     },
     {
+      "id": "11610",
+      "name": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "status": "IR"
+    },
+    {
       "id": "5086",
       "name": "Marquez Valdes-Scantling",
       "position": "WR",
@@ -4922,6 +4915,13 @@
       "position": "WR",
       "team": "MIN",
       "status": "Out"
+    },
+    {
+      "id": "10232",
+      "name": "Michael Wilson",
+      "position": "WR",
+      "team": "ARI",
+      "status": "IR"
     },
     {
       "id": "13645",
@@ -5488,7 +5488,6 @@
     "10213",
     "10219",
     "10229",
-    "10232",
     "10236",
     "10859",
     "11533",
@@ -5503,7 +5502,6 @@
     "11584",
     "11586",
     "11604",
-    "11610",
     "11620",
     "11625",
     "11631",
@@ -5511,8 +5509,10 @@
     "11635",
     "11646",
     "1166",
+    "11729",
     "11786",
     "11792",
+    "12469",
     "12474",
     "12481",
     "12489",
@@ -5553,6 +5553,7 @@
     "1466",
     "1479",
     "1945",
+    "2020",
     "2133",
     "2216",
     "2449",
@@ -5654,7 +5655,6 @@
     "9758",
     "9997",
     "BAL",
-    "BUF",
     "CHI",
     "CLE",
     "DEN",
@@ -6876,13 +6876,6 @@
       "waiver_position": 7,
       "players": [
         {
-          "id": "10232",
-          "name": "Michael Wilson",
-          "position": "WR",
-          "team": "ARI",
-          "status": "IR"
-        },
-        {
           "id": "10236",
           "name": "Dalton Kincaid",
           "position": "TE",
@@ -6890,11 +6883,18 @@
           "status": "Active"
         },
         {
-          "id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA",
-          "status": "IR"
+          "id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active"
+        },
+        {
+          "id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active"
         },
         {
           "id": "12499",
@@ -7037,6 +7037,13 @@
           "status": "Active"
         },
         {
+          "id": "2020",
+          "name": "Cairo Santos",
+          "position": "K",
+          "team": "CHI",
+          "status": "Active"
+        },
+        {
           "id": "4663",
           "name": "Austin Ekeler",
           "position": "RB",
@@ -7091,13 +7098,6 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active"
-        },
-        {
-          "id": "BUF",
-          "name": "BUF",
-          "position": "DEF",
-          "team": "BUF",
-          "status": ""
         },
         {
           "id": "SEA",
