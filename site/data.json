@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T19:02:53+00:00",
+  "updated_at_utc": "2026-12-13T07:57:26+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1701,7 +1701,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "9227",
@@ -2191,7 +2191,7 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "4349",
@@ -2282,7 +2282,7 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "team": "NYG",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "12826",
@@ -3360,14 +3360,14 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "4602",
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13322",
@@ -4791,6 +4791,13 @@
       "status": "Active"
     },
     {
+      "id": "5938",
+      "name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "team": "DEN",
+      "status": "Active"
+    },
+    {
       "id": "11520",
       "name": "Lucky Jackson",
       "position": "WR",
@@ -4809,7 +4816,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "4177",
@@ -5886,7 +5893,7 @@
           "name": "Parker Washington",
           "position": "WR",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "CLE",
@@ -6201,7 +6208,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "6130",
