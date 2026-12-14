@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T23:43:50+00:00",
+  "updated_at_utc": "2026-12-14T11:04:46+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1981,7 +1981,7 @@
       "name": "MarShawn Lloyd",
       "position": "RB",
       "team": "GB",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13516",
@@ -3976,7 +3976,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "4274",
@@ -4326,7 +4326,7 @@
       "name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11616",
@@ -5159,7 +5159,7 @@
       "name": "Skyler Bell",
       "position": "WR",
       "team": "BUF",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8168",
@@ -6943,7 +6943,7 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "9488",
@@ -7167,7 +7167,7 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "5859",
