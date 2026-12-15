@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T11:04:46+00:00",
+  "updated_at_utc": "2026-12-15T08:36:44+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -40,7 +40,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -125,13 +125,13 @@
     "username": "kenneysc",
     "roster_id": 8,
     "settings": {
-      "fpts": 1666,
-      "fpts_against": 1490,
-      "fpts_against_decimal": 34,
-      "fpts_decimal": 44,
-      "losses": 6,
-      "ppts": 1851,
-      "ppts_decimal": 84,
+      "fpts": 1803,
+      "fpts_against": 1629,
+      "fpts_against_decimal": 88,
+      "fpts_decimal": 0,
+      "losses": 7,
+      "ppts": 1993,
+      "ppts_decimal": 90,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
@@ -357,7 +357,7 @@
       }
     ]
   },
-  "week": 14,
+  "week": 15,
   "free_agents": [
     {
       "id": "ARI",
@@ -854,7 +854,7 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5854",
@@ -1099,7 +1099,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8161",
@@ -1603,7 +1603,7 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4263",
@@ -1646,6 +1646,13 @@
       "position": "RB",
       "team": "SEA",
       "status": "IR"
+    },
+    {
+      "id": "13603",
+      "name": "Gregory Desrosiers Jr.",
+      "position": "RB",
+      "team": "LAC",
+      "status": "Active"
     },
     {
       "id": "8123",
@@ -2198,7 +2205,7 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12531",
@@ -2590,7 +2597,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "10214",
@@ -3342,6 +3349,13 @@
       "status": "Active"
     },
     {
+      "id": "12851",
+      "name": "Rivaldo Fairweather",
+      "position": "TE",
+      "team": "CHI",
+      "status": "Active"
+    },
+    {
       "id": "4602",
       "name": "Robert Tonyan",
       "position": "TE",
@@ -3381,7 +3395,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "8583",
@@ -3794,7 +3808,7 @@
       "name": "CJ Williams",
       "position": "WR",
       "team": "JAX",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5223",
@@ -4641,7 +4655,7 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3634",
@@ -5674,86 +5688,6 @@
           "status": ""
         }
       ]
-    },
-    {
-      "transaction_id": "1436146549557063680",
-      "type": "waiver",
-      "status": "failed",
-      "created": 1796766529029,
-      "status_updated": 1796803900226,
-      "leg": 13,
-      "adds": [
-        {
-          "id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active"
-        }
-      ],
-      "drops": []
-    },
-    {
-      "transaction_id": "1436146433043476480",
-      "type": "waiver",
-      "status": "failed",
-      "created": 1796766501249,
-      "status_updated": 1796803900226,
-      "leg": 13,
-      "adds": [
-        {
-          "id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "status": "Active"
-        }
-      ],
-      "drops": []
-    },
-    {
-      "transaction_id": "1436146253950910464",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1796766458550,
-      "status_updated": 1796803900226,
-      "leg": 13,
-      "adds": [
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "position": "WR",
-          "team": "MIA",
-          "status": "Questionable"
-        }
-      ],
-      "drops": [
-        {
-          "id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active"
-        }
-      ]
-    },
-    {
-      "transaction_id": "1435328269246291968",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796571435800,
-      "status_updated": 1796571435800,
-      "leg": 13,
-      "adds": [],
-      "drops": [
-        {
-          "id": "13274",
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active"
-        }
-      ]
     }
   ],
   "league_teams": [
@@ -5762,10 +5696,10 @@
       "owner_id": "483071829951377408",
       "name": "Who Dey Consulting",
       "record": {
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "ties": 0,
-        "points_for": 1884.56
+        "points_for": 2022.94
       },
       "waiver_position": 10,
       "players": [
@@ -5882,9 +5816,9 @@
       "name": "Jess249",
       "record": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "points_for": 1468.02
+        "points_for": 1569.24
       },
       "waiver_position": 1,
       "players": [
@@ -6001,9 +5935,9 @@
       "name": "WillyPickles",
       "record": {
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "ties": 0,
-        "points_for": 1312.72
+        "points_for": 1401.78
       },
       "waiver_position": 3,
       "players": [
@@ -6012,7 +5946,7 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "11539",
@@ -6040,7 +5974,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12533",
@@ -6119,10 +6053,10 @@
       "owner_id": "1397805758120230912",
       "name": "Twin1",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 7,
         "ties": 0,
-        "points_for": 1560.46
+        "points_for": 1726.16
       },
       "waiver_position": 8,
       "players": [
@@ -6201,7 +6135,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7594",
@@ -6245,10 +6179,10 @@
       "owner_id": "1398295402129698816",
       "name": "Veronica\u2019s Victory",
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 7,
         "ties": 0,
-        "points_for": 1692.92
+        "points_for": 1832.46
       },
       "waiver_position": 12,
       "players": [
@@ -6365,9 +6299,9 @@
       "name": "Unreconcilable Defenses ",
       "record": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "points_for": 1545.04
+        "points_for": 1653.8
       },
       "waiver_position": 6,
       "players": [
@@ -6411,7 +6345,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "4199",
@@ -6467,7 +6401,7 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7600",
@@ -6490,10 +6424,10 @@
       "owner_id": "1399045770811826176",
       "name": "Account Me In",
       "record": {
-        "wins": 3,
+        "wins": 4,
         "losses": 10,
         "ties": 0,
-        "points_for": 1341.68
+        "points_for": 1454.32
       },
       "waiver_position": 2,
       "players": [
@@ -6610,9 +6544,9 @@
       "name": "Going Concern",
       "record": {
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "points_for": 1666.44
+        "points_for": 1803.0
       },
       "waiver_position": 11,
       "players": [
@@ -6728,10 +6662,10 @@
       "owner_id": "1395412496453488640",
       "name": "Fi-Skol Year",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "points_for": 1655.28
+        "points_for": 1774.86
       },
       "waiver_position": 5,
       "players": [
@@ -6847,10 +6781,10 @@
       "owner_id": "1266075211967496192",
       "name": "Go Pack Go Kraft \ud83e\uddc0 ",
       "record": {
-        "wins": 11,
+        "wins": 12,
         "losses": 2,
         "ties": 0,
-        "points_for": 1747.66
+        "points_for": 1895.04
       },
       "waiver_position": 7,
       "players": [
@@ -6974,9 +6908,9 @@
       "name": "sunnyDD",
       "record": {
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "points_for": 1653.56
+        "points_for": 1781.64
       },
       "waiver_position": 9,
       "players": [
@@ -7034,7 +6968,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7525",
@@ -7093,9 +7027,9 @@
       "name": "Caboose",
       "record": {
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "points_for": 1550.04
+        "points_for": 1644.88
       },
       "waiver_position": 4,
       "players": [
