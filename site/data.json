@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T08:36:44+00:00",
+  "updated_at_utc": "2026-12-16T03:57:16+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -23,7 +23,7 @@
     ],
     "settings": {
       "best_ball": 0,
-      "last_report": 13,
+      "last_report": 14,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -504,6 +504,13 @@
       "name": "Andy Borregales",
       "position": "K",
       "team": "NE",
+      "status": "Active"
+    },
+    {
+      "id": "13066",
+      "name": "Ben Sauls",
+      "position": "K",
+      "team": "NYG",
       "status": "Active"
     },
     {
@@ -2562,7 +2569,7 @@
       "name": "Dan Villari",
       "position": "TE",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8225",
@@ -2751,7 +2758,7 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "8177",
@@ -3052,7 +3059,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13957",
@@ -3192,6 +3199,13 @@
       "name": "Max Klare",
       "position": "TE",
       "team": "LAR",
+      "status": "Active"
+    },
+    {
+      "id": "12154",
+      "name": "Messiah Swinson",
+      "position": "TE",
+      "team": "CAR",
       "status": "Active"
     },
     {
@@ -3395,7 +3409,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "8583",
@@ -3577,6 +3591,13 @@
       "name": "Zach Ertz",
       "position": "TE",
       "team": "PHI",
+      "status": "Active"
+    },
+    {
+      "id": "13110",
+      "name": "Zach Horton",
+      "position": "TE",
+      "team": "LAR",
       "status": "Active"
     },
     {
@@ -3860,6 +3881,13 @@
       "status": "Active"
     },
     {
+      "id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "position": "WR",
+      "team": "DET",
+      "status": "Active"
+    },
+    {
       "id": "12908",
       "name": "Chandler Brayboy",
       "position": "WR",
@@ -3983,7 +4011,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7090",
@@ -4252,13 +4280,6 @@
       "status": "Active"
     },
     {
-      "id": "7559",
-      "name": "Ihmir Smith-Marsette",
-      "position": "WR",
-      "team": "BAL",
-      "status": "Active"
-    },
-    {
       "id": "8861",
       "name": "Irvin Charles",
       "position": "WR",
@@ -4467,6 +4488,13 @@
       "position": "WR",
       "team": "MIA",
       "status": "Out"
+    },
+    {
+      "id": "11311",
+      "name": "Jason Brownlee",
+      "position": "WR",
+      "team": "LV",
+      "status": "Active"
     },
     {
       "id": "12484",
@@ -5068,7 +5096,7 @@
       "name": "Rashid Shaheed",
       "position": "WR",
       "team": "SEA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7571",
@@ -5243,6 +5271,13 @@
       "name": "Tez Johnson",
       "position": "WR",
       "team": "TB",
+      "status": "Active"
+    },
+    {
+      "id": "12860",
+      "name": "Theo Wease Jr.",
+      "position": "WR",
+      "team": "LAC",
       "status": "Active"
     },
     {
