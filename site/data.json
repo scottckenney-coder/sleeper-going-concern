@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T15:18:43+00:00",
+  "updated_at_utc": "2026-12-16T22:42:03+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -172,7 +172,7 @@
         "name": "Konata Mumpfield",
         "position": "WR",
         "team": "LAR",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "4217",
@@ -276,7 +276,7 @@
         "name": "Konata Mumpfield",
         "position": "WR",
         "team": "LAR",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "13294",
@@ -539,7 +539,7 @@
       "name": "Charlie Smyth",
       "position": "K",
       "team": "NO",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "5095",
@@ -1106,7 +1106,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "8161",
@@ -1543,13 +1543,6 @@
       "status": "Active"
     },
     {
-      "id": "4718",
-      "name": "Dare Ogunbowale",
-      "position": "RB",
-      "team": "HOU",
-      "status": "Active"
-    },
-    {
       "id": "13339",
       "name": "Davon Booth",
       "position": "RB",
@@ -1656,7 +1649,7 @@
     },
     {
       "id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
       "team": "LAC",
       "status": "Active"
@@ -1781,13 +1774,6 @@
       "status": "IR"
     },
     {
-      "id": "7537",
-      "name": "Jaret Patterson",
-      "position": "RB",
-      "team": "DEN",
-      "status": "Active"
-    },
-    {
       "id": "8194",
       "name": "Jashaun Corbin",
       "position": "RB",
@@ -1869,6 +1855,13 @@
       "name": "Josh Williams",
       "position": "RB",
       "team": "TB",
+      "status": "Active"
+    },
+    {
+      "id": "13923",
+      "name": "Joshua Pitsenberger",
+      "position": "RB",
+      "team": "HOU",
       "status": "Active"
     },
     {
@@ -1967,7 +1960,7 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "12969",
@@ -2075,13 +2068,6 @@
       "status": "Active"
     },
     {
-      "id": "8116",
-      "name": "Pierre Strong Jr.",
-      "position": "RB",
-      "team": "GB",
-      "status": "Active"
-    },
-    {
       "id": "12472",
       "name": "Raheim Sanders",
       "position": "RB",
@@ -2159,13 +2145,6 @@
       "status": "Active"
     },
     {
-      "id": "9506",
-      "name": "Sean Tucker",
-      "position": "RB",
-      "team": "TB",
-      "status": "Active"
-    },
-    {
       "id": "13424",
       "name": "Seth McGowan",
       "position": "RB",
@@ -2219,7 +2198,7 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "status": "Questionable"
+      "status": "IR"
     },
     {
       "id": "12531",
@@ -2262,6 +2241,13 @@
       "position": "RB",
       "team": "TEN",
       "status": "IR"
+    },
+    {
+      "id": "8132",
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "team": "ARI",
+      "status": "Active"
     },
     {
       "id": "8208",
@@ -2555,7 +2541,7 @@
       "name": "Colson Yankoff",
       "position": "TE",
       "team": "WAS",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "5022",
@@ -2611,7 +2597,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "10214",
@@ -2653,7 +2639,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "6001",
@@ -2744,7 +2730,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "5985",
@@ -2779,7 +2765,7 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12502",
@@ -2999,6 +2985,13 @@
       "status": "Active"
     },
     {
+      "id": "13312",
+      "name": "Josh Kattus",
+      "position": "TE",
+      "team": "MIN",
+      "status": "Active"
+    },
+    {
       "id": "5973",
       "name": "Josh Oliver",
       "position": "TE",
@@ -3101,7 +3094,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7602",
@@ -3443,7 +3436,7 @@
       "id": "13827",
       "name": "Tanner Arkin",
       "position": "TE",
-      "team": "NE",
+      "team": "GB",
       "status": "Active"
     },
     {
@@ -4074,7 +4067,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6540",
@@ -4504,13 +4497,6 @@
       "status": "Active"
     },
     {
-      "id": "11056",
-      "name": "Jared Wayne",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Questionable"
-    },
-    {
       "id": "11311",
       "name": "Jason Brownlee",
       "position": "WR",
@@ -4882,17 +4868,17 @@
       "status": "Active"
     },
     {
-      "id": "14058",
-      "name": "Malick Meiga",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Active"
-    },
-    {
       "id": "13329",
       "name": "Malik Benson",
       "position": "WR",
       "team": "LV",
+      "status": "Active"
+    },
+    {
+      "id": "11210",
+      "name": "Malik Heath",
+      "position": "WR",
+      "team": "WAS",
       "status": "Active"
     },
     {
@@ -5117,7 +5103,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13297",
@@ -5666,7 +5652,6 @@
     "8126",
     "8130",
     "8131",
-    "8132",
     "8134",
     "8136",
     "8137",
@@ -5692,6 +5677,7 @@
     "9487",
     "9488",
     "9500",
+    "9506",
     "9509",
     "9753",
     "9758",
@@ -5764,7 +5750,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Doubtful"
+          "status": "Questionable"
         },
         {
           "id": "12507",
@@ -5792,14 +5778,14 @@
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "5967",
           "name": "Tony Pollard",
           "position": "RB",
           "team": "TEN",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "6770",
@@ -5813,7 +5799,7 @@
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7839",
@@ -5830,13 +5816,6 @@
           "status": "Active"
         },
         {
-          "id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active"
-        },
-        {
           "id": "8146",
           "name": "Garrett Wilson",
           "position": "WR",
@@ -5849,6 +5828,13 @@
           "position": "WR",
           "team": "JAX",
           "status": "Questionable"
+        },
+        {
+          "id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active"
         },
         {
           "id": "CLE",
@@ -5967,7 +5953,7 @@
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "DET",
@@ -6324,7 +6310,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "8228",
@@ -6520,7 +6506,7 @@
           "name": "Chris Boswell",
           "position": "K",
           "team": "PIT",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "3198",
@@ -6534,7 +6520,7 @@
           "name": "Chris Godwin Jr.",
           "position": "WR",
           "team": "TB",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "4984",
@@ -6576,7 +6562,7 @@
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "BAL",
@@ -6625,7 +6611,7 @@
           "name": "Konata Mumpfield",
           "position": "WR",
           "team": "LAR",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13294",
@@ -6926,7 +6912,7 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "status": "Out"
+          "status": "IR"
         },
         {
           "id": "9488",
@@ -7122,7 +7108,7 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "team": "CLE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13279",
@@ -7150,7 +7136,7 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "5859",
