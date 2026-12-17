@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T16:07:53+00:00",
+  "updated_at_utc": "2026-12-17T20:39:44+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -637,13 +637,6 @@
       "name": "Spencer Shrader",
       "position": "K",
       "team": "IND",
-      "status": "Active"
-    },
-    {
-      "id": "11145",
-      "name": "Tanner Brown",
-      "position": "K",
-      "team": "NO",
       "status": "Active"
     },
     {
@@ -2068,6 +2061,13 @@
       "status": "Active"
     },
     {
+      "id": "8116",
+      "name": "Pierre Strong Jr.",
+      "position": "RB",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "12472",
       "name": "Raheim Sanders",
       "position": "RB",
@@ -3066,7 +3066,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13957",
@@ -3766,7 +3766,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8756",
@@ -5502,7 +5502,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13411",
@@ -6554,7 +6554,7 @@
           "name": "Christian Watson",
           "position": "WR",
           "team": "GB",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "9997",
