@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T22:42:03+00:00",
+  "updated_at_utc": "2026-12-17T02:54:03+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -388,6 +388,13 @@
       "status": ""
     },
     {
+      "id": "CHI",
+      "name": "CHI",
+      "position": "DEF",
+      "team": "CHI",
+      "status": ""
+    },
+    {
       "id": "CIN",
       "name": "CIN",
       "position": "DEF",
@@ -462,13 +469,6 @@
       "name": "PIT",
       "position": "DEF",
       "team": "PIT",
-      "status": ""
-    },
-    {
-      "id": "TB",
-      "name": "TB",
-      "position": "DEF",
-      "team": "TB",
       "status": ""
     },
     {
@@ -2586,6 +2586,13 @@
       "status": "Active"
     },
     {
+      "id": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "status": "Questionable"
+    },
+    {
       "id": "12357",
       "name": "David Martin-Robinson",
       "position": "TE",
@@ -4445,7 +4452,7 @@
       "name": "Jalen Nailor",
       "position": "WR",
       "team": "LV",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "6798",
@@ -4711,7 +4718,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12971",
@@ -5096,7 +5103,7 @@
       "name": "Rashid Shaheed",
       "position": "WR",
       "team": "SEA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "7571",
@@ -5236,7 +5243,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8250",
@@ -5446,7 +5453,7 @@
       "name": "Xavier Gipson",
       "position": "WR",
       "team": "NYG",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13042",
@@ -5460,7 +5467,7 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11626",
@@ -5586,7 +5593,6 @@
     "2133",
     "2216",
     "2449",
-    "2505",
     "2747",
     "3163",
     "3198",
@@ -5683,7 +5689,6 @@
     "9758",
     "9997",
     "BAL",
-    "CHI",
     "CLE",
     "DEN",
     "DET",
@@ -5695,7 +5700,8 @@
     "MIN",
     "PHI",
     "SEA",
-    "SF"
+    "SF",
+    "TB"
   ],
   "recent_team_transactions": [
     {
@@ -6009,7 +6015,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12533",
@@ -6257,13 +6263,6 @@
           "status": "Active"
         },
         {
-          "id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Questionable"
-        },
-        {
           "id": "3163",
           "name": "Jared Goff",
           "position": "QB",
@@ -6320,10 +6319,10 @@
           "status": "Active"
         },
         {
-          "id": "CHI",
-          "name": "CHI",
+          "id": "TB",
+          "name": "TB",
           "position": "DEF",
-          "team": "CHI",
+          "team": "TB",
           "status": ""
         }
       ]
@@ -6429,7 +6428,7 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "team": "DAL",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7021",
@@ -6968,7 +6967,7 @@
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "11620",
@@ -7087,7 +7086,7 @@
           "name": "Adonai Mitchell",
           "position": "WR",
           "team": "NYJ",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "1166",
