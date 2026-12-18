@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T23:57:53+00:00",
+  "updated_at_utc": "2026-12-18T05:08:53+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -945,7 +945,7 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "10215",
@@ -1018,6 +1018,13 @@
       "status": "Active"
     },
     {
+      "id": "11557",
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "13428",
       "name": "Joey Aguilar",
       "position": "QB",
@@ -1064,7 +1071,7 @@
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5127",
@@ -3538,13 +3545,6 @@
       "status": "Active"
     },
     {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Active"
-    },
-    {
       "id": "11381",
       "name": "Travis Vokolek",
       "position": "TE",
@@ -3759,7 +3759,7 @@
       "name": "Brandin Cooks",
       "position": "WR",
       "team": "SF",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "6803",
@@ -4389,7 +4389,7 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13904",
@@ -5327,7 +5327,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13356",
@@ -5528,7 +5528,6 @@
     "11435",
     "11533",
     "11539",
-    "11557",
     "11560",
     "11563",
     "11565",
@@ -5653,6 +5652,7 @@
     "7594",
     "7600",
     "7611",
+    "7694",
     "7839",
     "8112",
     "8126",
@@ -6379,7 +6379,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "4199",
@@ -6704,13 +6704,6 @@
       "waiver_position": 5,
       "players": [
         {
-          "id": "11557",
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI",
-          "status": "Active"
-        },
-        {
           "id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
@@ -6757,6 +6750,13 @@
           "name": "Justin Jefferson",
           "position": "WR",
           "team": "MIN",
+          "status": "Active"
+        },
+        {
+          "id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active"
         },
         {
@@ -7002,7 +7002,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7525",
