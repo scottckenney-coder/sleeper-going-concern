@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T11:28:44+00:00",
+  "updated_at_utc": "2026-12-18T16:55:10+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -6176,7 +6176,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "7594",
@@ -6708,7 +6708,7 @@
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "12512",
