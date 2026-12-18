@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T16:55:10+00:00",
+  "updated_at_utc": "2026-12-18T21:05:54+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -539,7 +539,7 @@
       "name": "Charlie Smyth",
       "position": "K",
       "team": "NO",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "5095",
@@ -1687,7 +1687,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "9227",
@@ -1746,13 +1746,6 @@
       "status": "IR"
     },
     {
-      "id": "11439",
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
-      "status": "Active"
-    },
-    {
       "id": "3868",
       "name": "Jalen Richard",
       "position": "RB",
@@ -1792,7 +1785,7 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12457",
@@ -2653,7 +2646,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "6001",
@@ -2744,7 +2737,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "5985",
@@ -3108,7 +3101,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "7602",
@@ -3185,7 +3178,7 @@
       "name": "Marlin Klein",
       "position": "TE",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13032",
@@ -3598,7 +3591,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "4490",
@@ -3731,7 +3724,7 @@
       "name": "Beaux Collins",
       "position": "WR",
       "team": "ATL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "7757",
@@ -3766,7 +3759,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "8756",
@@ -4151,7 +4144,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13621",
@@ -4998,7 +4991,7 @@
       "name": "Myles Price",
       "position": "WR",
       "team": "MIN",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13963",
@@ -5243,7 +5236,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "8250",
@@ -5467,7 +5460,7 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "11626",
@@ -5502,7 +5495,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13411",
@@ -5798,7 +5791,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "7588",
@@ -5931,7 +5924,7 @@
           "name": "Alvin Kamara",
           "position": "RB",
           "team": "NO",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "4046",
@@ -6015,7 +6008,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12533",
@@ -6561,7 +6554,7 @@
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "BAL",
@@ -6715,7 +6708,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "13345",
@@ -6834,7 +6827,7 @@
           "name": "Sione Vaki",
           "position": "RB",
           "team": "DET",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "12469",
@@ -7156,7 +7149,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "9500",
