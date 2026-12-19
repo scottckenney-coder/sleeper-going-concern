@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T19:47:05+00:00",
+  "updated_at_utc": "2026-12-19T22:36:28+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -186,7 +186,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "status": "Questionable"
+        "status": "Active"
       },
       {
         "id": "13296",
@@ -325,7 +325,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "status": "Questionable"
+        "status": "Active"
       },
       {
         "id": "8138",
@@ -423,10 +423,10 @@
       "status": ""
     },
     {
-      "id": "KC",
-      "name": "KC",
+      "id": "JAX",
+      "name": "JAX",
       "position": "DEF",
-      "team": "KC",
+      "team": "JAX",
       "status": ""
     },
     {
@@ -654,6 +654,13 @@
       "status": "Active"
     },
     {
+      "id": "12711",
+      "name": "Tyler Loop",
+      "position": "K",
+      "team": "BAL",
+      "status": "Active"
+    },
+    {
       "id": "3678",
       "name": "Wil Lutz",
       "position": "K",
@@ -812,7 +819,7 @@
       "name": "Cole Payton",
       "position": "QB",
       "team": "PHI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12773",
@@ -1120,7 +1127,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "2307",
@@ -1169,7 +1176,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4926",
@@ -1449,7 +1456,7 @@
       "name": "Brian Robinson Jr.",
       "position": "RB",
       "team": "ATL",
-      "status": "IR"
+      "status": "Active"
     },
     {
       "id": "12171",
@@ -1753,6 +1760,13 @@
       "status": "IR"
     },
     {
+      "id": "11439",
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "status": "Active"
+    },
+    {
       "id": "3868",
       "name": "Jalen Richard",
       "position": "RB",
@@ -1792,7 +1806,7 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12457",
@@ -2100,7 +2114,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13433",
@@ -2744,7 +2758,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "5985",
@@ -2800,7 +2814,7 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "12389",
@@ -4067,7 +4081,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "6540",
@@ -4144,7 +4158,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13621",
@@ -4193,7 +4207,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "11474",
@@ -5564,7 +5578,6 @@
     "12530",
     "12533",
     "12534",
-    "12711",
     "12718",
     "13276",
     "13279",
@@ -5686,7 +5699,7 @@
     "DET",
     "GB",
     "HOU",
-    "JAX",
+    "KC",
     "LAC",
     "LV",
     "MIN",
@@ -6109,13 +6122,6 @@
           "status": "Active"
         },
         {
-          "id": "12711",
-          "name": "Tyler Loop",
-          "position": "K",
-          "team": "BAL",
-          "status": "IR"
-        },
-        {
           "id": "13281",
           "name": "Jordyn Tyson",
           "position": "WR",
@@ -6200,10 +6206,10 @@
           "status": "Active"
         },
         {
-          "id": "JAX",
-          "name": "JAX",
+          "id": "KC",
+          "name": "KC",
           "position": "DEF",
-          "team": "JAX",
+          "team": "KC",
           "status": ""
         }
       ]
@@ -6652,7 +6658,7 @@
           "name": "Rhamondre Stevenson",
           "position": "RB",
           "team": "NE",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "8138",
@@ -7037,7 +7043,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "SEA",
