@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T21:05:54+00:00",
+  "updated_at_utc": "2026-12-19T00:27:09+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -619,6 +619,13 @@
       "status": "Active"
     },
     {
+      "id": "5230",
+      "name": "Michael Badgley",
+      "position": "K",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "7922",
       "name": "Riley Patterson",
       "position": "K",
@@ -637,6 +644,13 @@
       "name": "Spencer Shrader",
       "position": "K",
       "team": "IND",
+      "status": "Active"
+    },
+    {
+      "id": "11145",
+      "name": "Tanner Brown",
+      "position": "K",
+      "team": "NO",
       "status": "Active"
     },
     {
@@ -1498,7 +1512,7 @@
       "name": "Connor Heyward",
       "position": "RB",
       "team": "LV",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12491",
@@ -2310,7 +2324,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "11603",
@@ -2541,7 +2555,7 @@
       "name": "Colson Yankoff",
       "position": "TE",
       "team": "WAS",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "5022",
@@ -2772,7 +2786,7 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12502",
@@ -3472,7 +3486,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "3333",
@@ -3584,7 +3598,7 @@
       "name": "Will Kacmarek",
       "position": "TE",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "10220",
@@ -4032,7 +4046,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "4274",
@@ -4445,7 +4459,7 @@
       "name": "Jalen Nailor",
       "position": "WR",
       "team": "LV",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6798",
@@ -4585,7 +4599,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "9756",
@@ -5446,7 +5460,7 @@
       "name": "Xavier Gipson",
       "position": "WR",
       "team": "NYG",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "13042",
@@ -6960,7 +6974,7 @@
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "11620",
@@ -7100,7 +7114,7 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "team": "CLE",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "13279",
@@ -7128,7 +7142,7 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "5859",
