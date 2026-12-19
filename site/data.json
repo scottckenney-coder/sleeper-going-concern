@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T15:52:18+00:00",
+  "updated_at_utc": "2026-12-19T19:47:05+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -626,13 +626,6 @@
       "status": "Active"
     },
     {
-      "id": "7922",
-      "name": "Riley Patterson",
-      "position": "K",
-      "team": "BAL",
-      "status": "Active"
-    },
-    {
       "id": "12961",
       "name": "Ryan Fitzgerald",
       "position": "K",
@@ -1127,7 +1120,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "IR"
+      "status": "Active"
     },
     {
       "id": "2307",
@@ -3605,7 +3598,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "4490",
@@ -3732,13 +3725,6 @@
       "position": "WR",
       "team": "NO",
       "status": "Out"
-    },
-    {
-      "id": "12889",
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
-      "status": "Active"
     },
     {
       "id": "7757",
@@ -4445,7 +4431,7 @@
       "name": "Jalen Cropper",
       "position": "WR",
       "team": "NO",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "11618",
