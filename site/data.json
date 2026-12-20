@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T01:27:08+00:00",
+  "updated_at_utc": "2026-12-20T07:03:39+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -413,6 +413,13 @@
       "name": "DAL",
       "position": "DEF",
       "team": "DAL",
+      "status": ""
+    },
+    {
+      "id": "HOU",
+      "name": "HOU",
+      "position": "DEF",
+      "team": "HOU",
       "status": ""
     },
     {
@@ -2089,13 +2096,6 @@
       "status": "Active"
     },
     {
-      "id": "12472",
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "status": "Active"
-    },
-    {
       "id": "11570",
       "name": "Rasheen Ali",
       "position": "RB",
@@ -2262,13 +2262,6 @@
       "position": "RB",
       "team": "TEN",
       "status": "IR"
-    },
-    {
-      "id": "8132",
-      "name": "Tyler Allgeier",
-      "position": "RB",
-      "team": "ARI",
-      "status": "Active"
     },
     {
       "id": "8208",
@@ -2527,6 +2520,13 @@
       "name": "Charlie Woerner",
       "position": "TE",
       "team": "ATL",
+      "status": "Active"
+    },
+    {
+      "id": "8210",
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "team": "WAS",
       "status": "Active"
     },
     {
@@ -5555,6 +5555,7 @@
     "11786",
     "11792",
     "12469",
+    "12472",
     "12474",
     "12481",
     "12489",
@@ -5664,6 +5665,7 @@
     "8126",
     "8130",
     "8131",
+    "8132",
     "8134",
     "8136",
     "8137",
@@ -5677,7 +5679,6 @@
     "8155",
     "8167",
     "8183",
-    "8210",
     "8228",
     "8259",
     "8408",
@@ -5698,7 +5699,6 @@
     "DEN",
     "DET",
     "GB",
-    "HOU",
     "KC",
     "LAC",
     "LV",
@@ -6710,6 +6710,13 @@
           "status": "Out"
         },
         {
+          "id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active"
+        },
+        {
           "id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
@@ -6766,17 +6773,17 @@
           "status": "Active"
         },
         {
+          "id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "status": "Active"
+        },
+        {
           "id": "8183",
           "name": "Brock Purdy",
           "position": "QB",
           "team": "SF",
-          "status": "Active"
-        },
-        {
-          "id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
           "status": "Active"
         },
         {
@@ -6792,13 +6799,6 @@
           "position": "RB",
           "team": "MIN",
           "status": "Active"
-        },
-        {
-          "id": "HOU",
-          "name": "HOU",
-          "position": "DEF",
-          "team": "HOU",
-          "status": ""
         },
         {
           "id": "MIN",
