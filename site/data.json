@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T17:51:20+00:00",
+  "updated_at_utc": "2026-12-20T20:59:12+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -784,7 +784,7 @@
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "3161",
@@ -1050,14 +1050,14 @@
       "name": "Joey Aguilar",
       "position": "QB",
       "team": "ARI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "260",
       "name": "Josh Johnson",
       "position": "QB",
       "team": "ARI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4179",
@@ -1211,7 +1211,7 @@
       "name": "Sam Ehlinger",
       "position": "QB",
       "team": "DEN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11558",
@@ -1302,7 +1302,7 @@
       "name": "Ty Simpson",
       "position": "QB",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7083",
@@ -1827,7 +1827,7 @@
       "name": "Jaylen Wright",
       "position": "RB",
       "team": "MIA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "4219",
@@ -1995,7 +1995,7 @@
       "name": "LeQuint Allen Jr.",
       "position": "RB",
       "team": "JAX",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "9510",
@@ -2506,7 +2506,7 @@
       "name": "Carter Runyon",
       "position": "TE",
       "team": "LV",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8127",
@@ -2576,7 +2576,7 @@
       "name": "Dallen Bentley",
       "position": "TE",
       "team": "DEN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13321",
@@ -2905,7 +2905,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "8698",
@@ -2947,7 +2947,7 @@
       "name": "Jelani Woods",
       "position": "TE",
       "team": "NYJ",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8145",
@@ -3010,7 +3010,7 @@
       "name": "Josh Cuevas",
       "position": "TE",
       "team": "BAL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13312",
@@ -3493,7 +3493,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "3333",
@@ -3696,7 +3696,7 @@
       "name": "Anthony Smith",
       "position": "WR",
       "team": "DAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13301",
@@ -3808,7 +3808,7 @@
       "name": "Brennan Presley",
       "position": "WR",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8414",
@@ -3885,7 +3885,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13744",
@@ -4186,7 +4186,7 @@
       "name": "Dont'e Thornton Jr.",
       "position": "WR",
       "team": "LV",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12946",
@@ -4382,7 +4382,7 @@
       "name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "11616",
@@ -4459,7 +4459,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12505",
@@ -4683,7 +4683,7 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "8755",
@@ -4830,7 +4830,7 @@
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
       "team": "DEN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11520",
@@ -5306,7 +5306,7 @@
       "name": "Tim Patrick",
       "position": "WR",
       "team": "NYJ",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "6588",
@@ -6000,7 +6000,7 @@
           "name": "Jayden Daniels",
           "position": "QB",
           "team": "WAS",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12481",
@@ -6021,7 +6021,7 @@
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
           "team": "WAS",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13298",
@@ -6238,7 +6238,7 @@
           "name": "Tyler Warren",
           "position": "TE",
           "team": "IND",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12534",
@@ -6763,7 +6763,7 @@
           "name": "Drake London",
           "position": "WR",
           "team": "ATL",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "8132",
@@ -7029,7 +7029,7 @@
           "name": "Bijan Robinson",
           "position": "RB",
           "team": "ATL",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "9753",
@@ -7106,7 +7106,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "status": "Active"
+          "status": "Out"
         },
         {
           "id": "4039",
