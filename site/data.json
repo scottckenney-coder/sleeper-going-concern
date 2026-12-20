@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T13:14:08+00:00",
+  "updated_at_utc": "2026-12-20T17:51:20+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -560,7 +560,7 @@
       "name": "Dominic Zvada",
       "position": "K",
       "team": "NYG",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5189",
@@ -665,7 +665,7 @@
       "name": "Tyler Loop",
       "position": "K",
       "team": "BAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "3678",
@@ -700,7 +700,7 @@
       "name": "Athan Kaliakmanis",
       "position": "QB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11931",
@@ -742,7 +742,7 @@
       "name": "Brady Cook",
       "position": "QB",
       "team": "MIA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3357",
@@ -875,7 +875,7 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5854",
@@ -889,7 +889,7 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13269",
@@ -938,7 +938,7 @@
       "name": "Haynes King",
       "position": "QB",
       "team": "CAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "9998",
@@ -952,7 +952,7 @@
       "name": "Jack Strand",
       "position": "QB",
       "team": "ATL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3257",
@@ -1134,7 +1134,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "2307",
@@ -1239,7 +1239,7 @@
       "name": "Shane Buechele",
       "position": "QB",
       "team": "IND",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8206",
@@ -1281,7 +1281,7 @@
       "name": "Taylen Green",
       "position": "QB",
       "team": "CLE",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11292",
@@ -1372,7 +1372,7 @@
       "name": "Adam Randall",
       "position": "RB",
       "team": "BAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7093",
@@ -1624,7 +1624,7 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4263",
@@ -1785,7 +1785,7 @@
       "name": "Jam Miller",
       "position": "RB",
       "team": "ATL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4137",
@@ -2016,7 +2016,7 @@
       "name": "MarShawn Lloyd",
       "position": "RB",
       "team": "GB",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13516",
@@ -2135,7 +2135,7 @@
       "name": "Robert Henry Jr.",
       "position": "RB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13416",
@@ -2611,7 +2611,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "12357",
@@ -3465,7 +3465,7 @@
       "name": "Tanner Arkin",
       "position": "TE",
       "team": "GB",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8849",
@@ -3703,7 +3703,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12460",
@@ -3822,7 +3822,7 @@
       "name": "Bryce Lance",
       "position": "WR",
       "team": "NO",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11959",
@@ -3857,7 +3857,7 @@
       "name": "CJ Williams",
       "position": "WR",
       "team": "JAX",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5223",
@@ -4266,13 +4266,6 @@
       "status": "Active"
     },
     {
-      "id": "13101",
-      "name": "Gage Larvadain",
-      "position": "WR",
-      "team": "BAL",
-      "status": "Active"
-    },
-    {
       "id": "4922",
       "name": "Garrett Scantling",
       "position": "WR",
@@ -4326,7 +4319,7 @@
       "name": "Isaiah Bond",
       "position": "WR",
       "team": "CLE",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "6920",
@@ -4704,7 +4697,7 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "3634",
@@ -4725,7 +4718,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12971",
@@ -4991,7 +4984,7 @@
       "name": "Mitch Tinsley",
       "position": "WR",
       "team": "CIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13199",
@@ -5054,7 +5047,7 @@
       "name": "Olamide Zaccheaus",
       "position": "WR",
       "team": "ATL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13905",
@@ -5222,7 +5215,7 @@
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12756",
@@ -5762,7 +5755,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "12507",
@@ -6140,7 +6133,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "4993",
@@ -6504,7 +6497,7 @@
           "name": "Chris Boswell",
           "position": "K",
           "team": "PIT",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "3198",
@@ -6735,7 +6728,7 @@
           "name": "Denzel Boston",
           "position": "WR",
           "team": "CLE",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "3214",
