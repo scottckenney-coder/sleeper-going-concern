@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T14:58:17+00:00",
+  "updated_at_utc": "2026-12-21T22:33:26+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -633,6 +633,13 @@
       "status": "Active"
     },
     {
+      "id": "7922",
+      "name": "Riley Patterson",
+      "position": "K",
+      "team": "WAS",
+      "status": "Active"
+    },
+    {
       "id": "12961",
       "name": "Ryan Fitzgerald",
       "position": "K",
@@ -1148,7 +1155,7 @@
       "name": "Mason Rudolph",
       "position": "QB",
       "team": "PIT",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13597",
@@ -2090,7 +2097,7 @@
     },
     {
       "id": "8116",
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "position": "RB",
       "team": "PIT",
       "status": "Active"
@@ -3888,6 +3895,13 @@
       "status": "Out"
     },
     {
+      "id": "13962",
+      "name": "Cameron Dorner",
+      "position": "WR",
+      "team": "TEN",
+      "status": "Active"
+    },
+    {
       "id": "13744",
       "name": "Cameron Ross",
       "position": "WR",
@@ -4711,7 +4725,7 @@
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "9504",
@@ -5348,7 +5362,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
+      "status": "Doubtful"
     },
     {
       "id": "11627",
@@ -6126,7 +6140,7 @@
           "name": "Drew Stevens",
           "position": "K",
           "team": "WAS",
-          "status": "Active"
+          "status": "IR"
         },
         {
           "id": "4147",
