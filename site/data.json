@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T22:33:26+00:00",
+  "updated_at_utc": "2026-12-22T03:30:05+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -574,7 +574,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4195",
@@ -924,7 +924,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "1373",
@@ -1295,7 +1295,7 @@
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "7610",
@@ -2709,7 +2709,7 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12521",
@@ -4109,7 +4109,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "14020",
@@ -5257,7 +5257,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "8250",
@@ -5481,7 +5481,7 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "11626",
