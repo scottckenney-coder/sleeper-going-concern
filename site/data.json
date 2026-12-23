@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T09:50:27+00:00",
+  "updated_at_utc": "2026-12-23T16:57:43+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -539,13 +539,6 @@
       "name": "Chad Ryland",
       "position": "K",
       "team": "ARI",
-      "status": "Active"
-    },
-    {
-      "id": "11653",
-      "name": "Charlie Smyth",
-      "position": "K",
-      "team": "NO",
       "status": "Active"
     },
     {
@@ -3398,6 +3391,13 @@
       "status": "Active"
     },
     {
+      "id": "13430",
+      "name": "RJ Maryland",
+      "position": "TE",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "12851",
       "name": "Rivaldo Fairweather",
       "position": "TE",
@@ -4725,7 +4725,7 @@
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "9504",
@@ -5557,6 +5557,7 @@
     "11632",
     "11635",
     "11646",
+    "11653",
     "1166",
     "11729",
     "11786",
@@ -6092,6 +6093,13 @@
           "name": "Tre Tucker",
           "position": "WR",
           "team": "LV",
+          "status": "Active"
+        },
+        {
+          "id": "11653",
+          "name": "Charlie Smyth",
+          "position": "K",
+          "team": "NO",
           "status": "Active"
         },
         {
