@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T16:57:43+00:00",
+  "updated_at_utc": "2026-12-23T21:54:21+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -186,7 +186,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "13296",
@@ -325,7 +325,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "status": "Active"
+        "status": "Questionable"
       },
       {
         "id": "8138",
@@ -829,6 +829,13 @@
       "status": "Active"
     },
     {
+      "id": "4574",
+      "name": "Cooper Rush",
+      "position": "QB",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "12773",
       "name": "DJ Uiagalelei",
       "position": "QB",
@@ -1043,7 +1050,7 @@
       "name": "Joe Milton",
       "position": "QB",
       "team": "PHI",
-      "status": "Doubtful"
+      "status": "IR"
     },
     {
       "id": "13428",
@@ -1197,7 +1204,7 @@
       "name": "Quinn Ewers",
       "position": "QB",
       "team": "JAX",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12470",
@@ -1288,7 +1295,7 @@
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7610",
@@ -1407,6 +1414,13 @@
       "name": "Ameer Abdullah",
       "position": "RB",
       "team": "JAX",
+      "status": "Active"
+    },
+    {
+      "id": "14041",
+      "name": "Anderson Castle",
+      "position": "RB",
+      "team": "TB",
       "status": "Active"
     },
     {
@@ -2107,7 +2121,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Questionable"
+      "status": "Doubtful"
     },
     {
       "id": "13433",
@@ -2163,13 +2177,6 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "status": "Active"
-    },
-    {
-      "id": "8220",
-      "name": "Sincere McCormick",
-      "position": "RB",
-      "team": "SF",
       "status": "Active"
     },
     {
@@ -2278,13 +2285,6 @@
       "status": "Active"
     },
     {
-      "id": "12826",
-      "name": "Ulysses Bentley IV",
-      "position": "RB",
-      "team": "CLE",
-      "status": "Active"
-    },
-    {
       "id": "3309",
       "name": "Wendell Smallwood",
       "position": "RB",
@@ -2296,7 +2296,7 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "8139",
@@ -2660,7 +2660,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6001",
@@ -2695,7 +2695,7 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12521",
@@ -2869,7 +2869,7 @@
       "id": "12045",
       "name": "Jack Westover",
       "position": "TE",
-      "team": "WAS",
+      "team": "NE",
       "status": "Active"
     },
     {
@@ -2898,7 +2898,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "IR"
     },
     {
       "id": "8698",
@@ -3108,7 +3108,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "7602",
@@ -3121,7 +3121,7 @@
       "id": "13292",
       "name": "Lake McRee",
       "position": "TE",
-      "team": "PIT",
+      "team": "ARI",
       "status": "Active"
     },
     {
@@ -3682,7 +3682,7 @@
       "name": "Anthony Gould",
       "position": "WR",
       "team": "IND",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13582",
@@ -4039,7 +4039,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "6149",
@@ -4070,25 +4070,11 @@
       "status": "Active"
     },
     {
-      "id": "11964",
-      "name": "Dayton Wade",
-      "position": "WR",
-      "team": "MIN",
-      "status": "Active"
-    },
-    {
       "id": "13417",
       "name": "De'Zhaun Stribling",
       "position": "WR",
       "team": "SF",
       "status": "IR"
-    },
-    {
-      "id": "2750",
-      "name": "DeAndre Carter",
-      "position": "WR",
-      "team": "DET",
-      "status": "Questionable"
     },
     {
       "id": "6540",
@@ -4102,7 +4088,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "14020",
@@ -4917,13 +4903,6 @@
       "status": "IR"
     },
     {
-      "id": "5086",
-      "name": "Marquez Valdes-Scantling",
-      "position": "WR",
-      "team": "DAL",
-      "status": "Active"
-    },
-    {
       "id": "11628",
       "name": "Marvin Harrison Jr.",
       "position": "WR",
@@ -5061,7 +5040,7 @@
       "name": "Olamide Zaccheaus",
       "position": "WR",
       "team": "ATL",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13905",
@@ -5883,7 +5862,7 @@
           "name": "Colston Loveland",
           "position": "TE",
           "team": "CHI",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12527",
@@ -5974,7 +5953,7 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "11539",
@@ -6002,7 +5981,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12533",
@@ -6380,7 +6359,7 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI",
-          "status": "Questionable"
+          "status": "IR"
         },
         {
           "id": "4881",
@@ -6478,7 +6457,7 @@
           "name": "Travis Hunter",
           "position": "DB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "13287",
@@ -6646,7 +6625,7 @@
           "name": "Rhamondre Stevenson",
           "position": "RB",
           "team": "NE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "8138",
@@ -6695,7 +6674,7 @@
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB",
-          "status": "Questionable"
+          "status": "Doubtful"
         },
         {
           "id": "12472",
