@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T09:18:12+00:00",
+  "updated_at_utc": "2026-12-24T16:39:23+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -416,13 +416,6 @@
       "status": ""
     },
     {
-      "id": "HOU",
-      "name": "HOU",
-      "position": "DEF",
-      "team": "HOU",
-      "status": ""
-    },
-    {
       "id": "IND",
       "name": "IND",
       "position": "DEF",
@@ -434,6 +427,13 @@
       "name": "JAX",
       "position": "DEF",
       "team": "JAX",
+      "status": ""
+    },
+    {
+      "id": "KC",
+      "name": "KC",
+      "position": "DEF",
+      "team": "KC",
       "status": ""
     },
     {
@@ -458,13 +458,6 @@
       "status": ""
     },
     {
-      "id": "NO",
-      "name": "NO",
-      "position": "DEF",
-      "team": "NO",
-      "status": ""
-    },
-    {
       "id": "NYG",
       "name": "NYG",
       "position": "DEF",
@@ -476,6 +469,13 @@
       "name": "NYJ",
       "position": "DEF",
       "team": "NYJ",
+      "status": ""
+    },
+    {
+      "id": "TB",
+      "name": "TB",
+      "position": "DEF",
+      "team": "TB",
       "status": ""
     },
     {
@@ -2677,13 +2677,6 @@
       "status": "Active"
     },
     {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "position": "TE",
-      "team": "NE",
-      "status": "Active"
-    },
-    {
       "id": "13349",
       "name": "Eli Stowers",
       "position": "TE",
@@ -3234,6 +3227,13 @@
       "name": "Michael Trigg",
       "position": "TE",
       "team": "DAL",
+      "status": "Active"
+    },
+    {
+      "id": "4993",
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "team": "CIN",
       "status": "Active"
     },
     {
@@ -4466,7 +4466,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Doubtful"
     },
     {
       "id": "12505",
@@ -5585,6 +5585,7 @@
     "13345",
     "13346",
     "13414",
+    "13421",
     "13968",
     "1466",
     "1479",
@@ -5613,7 +5614,6 @@
     "4943",
     "4983",
     "4984",
-    "4993",
     "5001",
     "5012",
     "5045",
@@ -5693,15 +5693,15 @@
     "DEN",
     "DET",
     "GB",
-    "KC",
+    "HOU",
     "LAC",
     "LV",
     "MIN",
+    "NO",
     "PHI",
     "PIT",
     "SEA",
-    "SF",
-    "TB"
+    "SF"
   ],
   "recent_team_transactions": [],
   "league_teams": [
@@ -6103,6 +6103,13 @@
           "status": "Questionable"
         },
         {
+          "id": "13421",
+          "name": "Eli Raridon",
+          "position": "TE",
+          "team": "NE",
+          "status": "Active"
+        },
+        {
           "id": "13968",
           "name": "Drew Stevens",
           "position": "K",
@@ -6115,13 +6122,6 @@
           "position": "RB",
           "team": "CIN",
           "status": "Questionable"
-        },
-        {
-          "id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "team": "CIN",
-          "status": "Active"
         },
         {
           "id": "5947",
@@ -6180,10 +6180,10 @@
           "status": "Active"
         },
         {
-          "id": "KC",
-          "name": "KC",
+          "id": "NO",
+          "name": "NO",
           "position": "DEF",
-          "team": "KC",
+          "team": "NO",
           "status": ""
         }
       ]
@@ -6292,10 +6292,10 @@
           "status": "Active"
         },
         {
-          "id": "TB",
-          "name": "TB",
+          "id": "HOU",
+          "name": "HOU",
           "position": "DEF",
-          "team": "TB",
+          "team": "HOU",
           "status": ""
         }
       ]
