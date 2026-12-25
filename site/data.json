@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T21:41:03+00:00",
+  "updated_at_utc": "2026-12-25T01:56:26+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -2520,7 +2520,7 @@
       "name": "Chris Manhertz",
       "position": "TE",
       "team": "NYG",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "6865",
@@ -2765,7 +2765,7 @@
       "name": "Grant Calcaterra",
       "position": "TE",
       "team": "PHI",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8172",
@@ -3066,7 +3066,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13957",
@@ -5243,7 +5243,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "8250",
@@ -6940,7 +6940,7 @@
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "11620",
