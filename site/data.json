@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T19:15:39+00:00",
+  "updated_at_utc": "2026-12-26T22:52:38+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -158,7 +158,7 @@
         "name": "Chase Brown",
         "position": "RB",
         "team": "CIN",
-        "status": "Questionable"
+        "status": "Out"
       },
       {
         "id": "11635",
@@ -339,7 +339,7 @@
         "name": "Chase Brown",
         "position": "RB",
         "team": "CIN",
-        "status": "Questionable"
+        "status": "Out"
       },
       {
         "id": "9758",
@@ -1246,7 +1246,7 @@
       "name": "Shane Buechele",
       "position": "QB",
       "team": "IND",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8206",
@@ -2114,7 +2114,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13433",
@@ -2282,7 +2282,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "status": "IR"
+      "status": "Questionable"
     },
     {
       "id": "11655",
@@ -2527,7 +2527,7 @@
       "name": "Chris Manhertz",
       "position": "TE",
       "team": "NYG",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "6865",
@@ -3780,7 +3780,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "8756",
@@ -3892,7 +3892,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13962",
@@ -3997,7 +3997,7 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "12829",
@@ -4067,7 +4067,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "4274",
@@ -6653,7 +6653,7 @@
           "name": "Chase Brown",
           "position": "RB",
           "team": "CIN",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "9758",
