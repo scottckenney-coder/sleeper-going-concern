@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T21:34:05+00:00",
+  "updated_at_utc": "2026-12-26T01:44:38+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1190,7 +1190,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "4926",
@@ -1204,7 +1204,7 @@
       "name": "Quinn Ewers",
       "position": "QB",
       "team": "JAX",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "12470",
@@ -1309,7 +1309,7 @@
       "name": "Ty Simpson",
       "position": "QB",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7083",
@@ -1834,7 +1834,7 @@
       "name": "Jaylen Wright",
       "position": "RB",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "4219",
@@ -1995,7 +1995,7 @@
       "name": "LeQuint Allen Jr.",
       "position": "RB",
       "team": "JAX",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "9510",
@@ -2114,7 +2114,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "13433",
@@ -2597,7 +2597,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable"
+      "status": "Doubtful"
     },
     {
       "id": "12357",
@@ -2611,7 +2611,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "10214",
@@ -3808,7 +3808,7 @@
       "name": "Brennan Presley",
       "position": "WR",
       "team": "LAR",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "8414",
@@ -3885,7 +3885,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13962",
@@ -4312,7 +4312,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "12535",
@@ -4466,7 +4466,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "id": "12505",
@@ -5327,7 +5327,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13356",
@@ -5729,7 +5729,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12507",
@@ -5988,7 +5988,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "12533",
@@ -6471,14 +6471,14 @@
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "1945",
           "name": "Chris Boswell",
           "position": "K",
           "team": "PIT",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "3198",
@@ -7003,7 +7003,7 @@
           "name": "Michael Mayer",
           "position": "TE",
           "team": "LV",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "9509",
