@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T22:52:38+00:00",
+  "updated_at_utc": "2026-12-27T02:29:23+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -693,14 +693,14 @@
       "name": "Anthony Richardson Sr.",
       "position": "QB",
       "team": "IND",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13557",
       "name": "Athan Kaliakmanis",
       "position": "QB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11931",
@@ -791,7 +791,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11851",
@@ -1169,7 +1169,7 @@
       "name": "Max Brosmer",
       "position": "QB",
       "team": "MIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "11559",
@@ -2135,7 +2135,7 @@
       "name": "Robert Henry Jr.",
       "position": "RB",
       "team": "WAS",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13416",
@@ -4571,7 +4571,7 @@
       "name": "Jeshaun Jones",
       "position": "WR",
       "team": "MIN",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13173",
