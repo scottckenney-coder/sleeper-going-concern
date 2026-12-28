@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T21:00:37+00:00",
+  "updated_at_utc": "2026-12-28T00:57:28+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -2044,7 +2044,7 @@
       "name": "Mike Washington Jr.",
       "position": "RB",
       "team": "LV",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13964",
@@ -2282,7 +2282,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "status": "Questionable"
+      "status": "Active"
     },
     {
       "id": "11655",
@@ -2821,7 +2821,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5957",
@@ -6471,7 +6471,7 @@
           "name": "Travis Hunter",
           "position": "DB",
           "team": "JAX",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "id": "13287",
