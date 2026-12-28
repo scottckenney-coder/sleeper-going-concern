@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:57:28+00:00",
+  "updated_at_utc": "2026-12-28T07:59:15+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -3171,7 +3171,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13013",
@@ -4655,7 +4655,7 @@
       "name": "Josh Cameron",
       "position": "WR",
       "team": "JAX",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "12848",
@@ -5855,7 +5855,7 @@
           "name": "Brian Thomas Jr.",
           "position": "WR",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "11632",
@@ -6408,7 +6408,7 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "team": "DAL",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "7021",
