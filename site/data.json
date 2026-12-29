@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T17:37:01+00:00",
+  "updated_at_utc": "2026-12-29T22:51:06+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -675,6 +675,13 @@
       "status": "Active"
     },
     {
+      "id": "11065",
+      "name": "Adrian Martinez",
+      "position": "QB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "10866",
       "name": "Aidan O'Connell",
       "position": "QB",
@@ -952,7 +959,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13602",
@@ -1141,7 +1148,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "2307",
@@ -2604,7 +2611,7 @@
       "name": "David Martin-Robinson",
       "position": "TE",
       "team": "TEN",
-      "status": "Active"
+      "status": "IR"
     },
     {
       "id": "4033",
@@ -2824,6 +2831,13 @@
       "status": "Inactive"
     },
     {
+      "id": "12975",
+      "name": "JJ Galbreath",
+      "position": "TE",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "11600",
       "name": "Ja'Tavion Sanders",
       "position": "TE",
@@ -3039,6 +3053,13 @@
       "position": "TE",
       "team": "NE",
       "status": "IR"
+    },
+    {
+      "id": "13400",
+      "name": "Justin Joly",
+      "position": "TE",
+      "team": "TEN",
+      "status": "Active"
     },
     {
       "id": "7002",
@@ -3739,6 +3760,13 @@
       "position": "WR",
       "team": "NO",
       "status": "Out"
+    },
+    {
+      "id": "12889",
+      "name": "Beaux Collins",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Active"
     },
     {
       "id": "7757",
@@ -5495,7 +5523,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13320",
