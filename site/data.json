@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:55:53+00:00",
+  "updated_at_utc": "2026-12-29T02:20:21+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -553,7 +553,7 @@
       "name": "Dominic Zvada",
       "position": "K",
       "team": "NYG",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "5189",
@@ -1141,7 +1141,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "2307",
@@ -1715,7 +1715,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "9227",
@@ -2534,7 +2534,7 @@
       "name": "Colby Parkinson",
       "position": "TE",
       "team": "LAR",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "6826",
@@ -3528,7 +3528,7 @@
       "name": "Thomas Fidone II",
       "position": "TE",
       "team": "NYG",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "13249",
@@ -3626,6 +3626,13 @@
       "name": "Wyatt Houston",
       "position": "TE",
       "team": "CAR",
+      "status": "Active"
+    },
+    {
+      "id": "7943",
+      "name": "Zach Davidson",
+      "position": "TE",
+      "team": "BUF",
       "status": "Active"
     },
     {
@@ -4326,7 +4333,7 @@
       "name": "Isaac TeSlaa",
       "position": "WR",
       "team": "DET",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "12503",
@@ -5040,6 +5047,13 @@
       "name": "Noah Thomas",
       "position": "WR",
       "team": "CIN",
+      "status": "Active"
+    },
+    {
+      "id": "13850",
+      "name": "Octavian Smith Jr.",
+      "position": "WR",
+      "team": "BAL",
       "status": "Active"
     },
     {
@@ -6128,7 +6142,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "5947",
@@ -6275,7 +6289,7 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET",
-          "status": "Questionable"
+          "status": "Active"
         },
         {
           "id": "8137",
