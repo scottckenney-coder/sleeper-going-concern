@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T02:20:21+00:00",
+  "updated_at_utc": "2026-12-29T09:49:13+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -40,7 +40,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 15,
+      "last_scored_leg": 16,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -357,7 +357,7 @@
       }
     ]
   },
-  "week": 16,
+  "week": 17,
   "free_agents": [
     {
       "id": "ARI",
@@ -952,7 +952,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "status": "Active"
+      "status": "Questionable"
     },
     {
       "id": "13602",
@@ -7150,7 +7150,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "9500",
