@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T09:49:13+00:00",
+  "updated_at_utc": "2026-12-29T17:37:01+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -1499,13 +1499,6 @@
       "position": "RB",
       "team": "NO",
       "status": "IR"
-    },
-    {
-      "id": "11186",
-      "name": "Carlos Washington Jr.",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Out"
     },
     {
       "id": "11582",
@@ -3048,13 +3041,6 @@
       "status": "IR"
     },
     {
-      "id": "13400",
-      "name": "Justin Joly",
-      "position": "TE",
-      "team": "MIA",
-      "status": "Active"
-    },
-    {
       "id": "7002",
       "name": "Juwan Johnson",
       "position": "TE",
@@ -4410,13 +4396,6 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "status": "Active"
-    },
-    {
-      "id": "13904",
-      "name": "Jacob De Jesus",
-      "position": "WR",
-      "team": "SEA",
       "status": "Active"
     },
     {
