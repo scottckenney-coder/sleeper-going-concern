@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T22:51:06+00:00",
+  "updated_at_utc": "2026-12-30T03:12:12+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -5988,7 +5988,7 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "11539",
@@ -6261,7 +6261,7 @@
           "name": "Stefon Diggs",
           "position": "WR",
           "team": "WAS",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "3163",
@@ -7031,7 +7031,7 @@
           "name": "Michael Mayer",
           "position": "TE",
           "team": "LV",
-          "status": "Out"
+          "status": "IR"
         },
         {
           "id": "9509",
