@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T14:24:10+00:00",
+  "updated_at_utc": "2026-12-31T21:01:46+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -3171,7 +3171,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "13013",
@@ -3794,14 +3794,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
-    },
-    {
-      "id": "8756",
-      "name": "Brandon Johnson",
-      "position": "WR",
-      "team": "PIT",
-      "status": "Active"
+      "status": "Out"
     },
     {
       "id": "7865",
@@ -4018,6 +4011,13 @@
       "name": "Coleman Owen",
       "position": "WR",
       "team": "GB",
+      "status": "Active"
+    },
+    {
+      "id": "13898",
+      "name": "Corey Rucker",
+      "position": "WR",
+      "team": "PHI",
       "status": "Active"
     },
     {
@@ -4269,7 +4269,7 @@
       "id": "13313",
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "status": "Active"
     },
     {
@@ -4620,7 +4620,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Out"
+      "status": "IR"
     },
     {
       "id": "9756",
@@ -4994,13 +4994,6 @@
       "status": "Active"
     },
     {
-      "id": "11068",
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Active"
-    },
-    {
       "id": "13199",
       "name": "Montorie Foster Jr.",
       "position": "WR",
@@ -5351,13 +5344,6 @@
       "status": "Questionable"
     },
     {
-      "id": "13356",
-      "name": "Trebor Pe\u00f1a",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Active"
-    },
-    {
       "id": "5154",
       "name": "Trent Sherfield",
       "position": "WR",
@@ -5369,7 +5355,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "11627",
@@ -5516,7 +5502,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "id": "13320",
@@ -6338,7 +6324,7 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "12519",
@@ -6730,7 +6716,7 @@
           "name": "Denzel Boston",
           "position": "WR",
           "team": "CLE",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "3214",
