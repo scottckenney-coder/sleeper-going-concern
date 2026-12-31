@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T23:59:27+00:00",
+  "updated_at_utc": "2026-12-31T06:05:21+00:00",
   "league": {
     "id": "1397672130383990784",
     "name": "Kettering Health",
@@ -4420,6 +4420,13 @@
       "status": "Active"
     },
     {
+      "id": "13904",
+      "name": "Jacob De Jesus",
+      "position": "WR",
+      "team": "SEA",
+      "status": "Active"
+    },
+    {
       "id": "13760",
       "name": "Jaden Bradley",
       "position": "WR",
@@ -7066,7 +7073,7 @@
           "name": "Emanuel Wilson",
           "position": "RB",
           "team": "SEA",
-          "status": "Active"
+          "status": "Questionable"
         },
         {
           "id": "11625",
